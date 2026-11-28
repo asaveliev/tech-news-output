@@ -1,0 +1,434 @@
+[
+  {
+    "hn_id": "50676672",
+    "title": "Farewell",
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "score": 628,
+    "descendants": 271,
+    "time": 1795866146,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674218",
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "url": "https://unkernel.dev",
+    "score": 480,
+    "descendants": 125,
+    "time": 1795835960,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676390",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "score": 366,
+    "descendants": 133,
+    "time": 1795862260,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676723",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "score": 299,
+    "descendants": 131,
+    "time": 1795866687,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674452",
+    "title": "Knuth: Moratorium on Error Reports",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "score": 293,
+    "descendants": 152,
+    "time": 1795837761,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673688",
+    "title": "Atari Homebrew Awards Cancelled",
+    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+    "score": 223,
+    "descendants": 261,
+    "time": 1795831405,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673521",
+    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+    "score": 200,
+    "descendants": 160,
+    "time": 1795829576,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676199",
+    "title": "Diablo II",
+    "url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "score": 110,
+    "descendants": 43,
+    "time": 1795859659,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676752",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "score": 101,
+    "descendants": 35,
+    "time": 1795867024,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677091",
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "score": 76,
+    "descendants": 34,
+    "time": 1795870215,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673444",
+    "title": "Alaska seized his plane over some beers. He is asking the Supreme Court for help",
+    "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
+    "score": 66,
+    "descendants": 71,
+    "time": 1795828816,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675195",
+    "title": "FastLanes: Next-gen File Format [pdf]",
+    "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+    "score": 47,
+    "descendants": 6,
+    "time": 1795846461,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50678273",
+    "title": "Physics Breakthrough Simulator",
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "score": 46,
+    "descendants": 8,
+    "time": 1795877565,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50678186",
+    "title": "AI Isn't That Dangerous",
+    "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+    "score": 45,
+    "descendants": 45,
+    "time": 1795876961,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673131",
+    "title": "Poland signs contract with Palantir worth $300M over 5 years",
+    "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+    "score": 41,
+    "descendants": 9,
+    "time": 1795825959,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674489",
+    "title": "Claude silently added rules to ignore users skintone preferences in our app",
+    "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+    "score": 38,
+    "descendants": 18,
+    "time": 1795838115,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677822",
+    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+    "score": 36,
+    "descendants": 21,
+    "time": 1795874779,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675294",
+    "title": "Goodbye, World: The End of Programmers",
+    "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+    "score": 35,
+    "descendants": 33,
+    "time": 1795847993,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677340",
+    "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+    "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+    "score": 32,
+    "descendants": 61,
+    "time": 1795872081,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673018",
+    "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+    "url": "https://tesseracted.com/experiments-llm-os/",
+    "score": 30,
+    "descendants": 9,
+    "time": 1795825019,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675069",
+    "title": "Google adding official Google AI plan support to Pi coding agent",
+    "url": "https://github.com/earendil-works/pi/pull/12614",
+    "score": 27,
+    "descendants": 6,
+    "time": 1795844569,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676333",
+    "title": "Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice",
+    "url": "https://dev.ua/en/news/durov-1795852825",
+    "score": 24,
+    "descendants": 4,
+    "time": 1795861483,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677302",
+    "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+    "url": "https://github.com/MVS-sysgen/sysgen",
+    "score": 24,
+    "descendants": 2,
+    "time": 1795871859,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675303",
+    "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "score": 23,
+    "descendants": 0,
+    "time": 1795848199,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677861",
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "score": 22,
+    "descendants": 18,
+    "time": 1795874979,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674376",
+    "title": "Hackers breach Erlang and Elixir package manager",
+    "url": "https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/",
+    "score": 22,
+    "descendants": 2,
+    "time": 1795837149,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675831",
+    "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+    "url": "https://fleetlayer.ai/",
+    "score": 20,
+    "descendants": 13,
+    "time": 1795855029,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676233",
+    "title": "GTA 6: The AI race to clone the biggest video game for PC",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+    "score": 19,
+    "descendants": 13,
+    "time": 1795859997,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50677350",
+    "title": "The Comfortable Life Is Killing You",
+    "url": "https://poeticoutlaws.substack.com/p/the-comfortable-life-is-killing-you",
+    "score": 19,
+    "descendants": 9,
+    "time": 1795872145,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675205",
+    "title": "It's never been more exhausting to buy stuff",
+    "url": "https://www.theatlantic.com/technology/2026/08/online-shopping-inescapable/688254/",
+    "score": 18,
+    "descendants": 2,
+    "time": 1795846633,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675878",
+    "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+    "url": "https://www.nature.com/articles/d41586-026-03875-6",
+    "score": 15,
+    "descendants": 4,
+    "time": 1795855668,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675022",
+    "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
+    "url": "https://twitter.com/superalesha/status/2125682626056839259",
+    "score": 14,
+    "descendants": 3,
+    "time": 1795843851,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673337",
+    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+    "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
+    "score": 13,
+    "descendants": 6,
+    "time": 1795827650,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50672987",
+    "title": "Manna (2003)",
+    "url": "https://en.wikipedia.org/wiki/Manna_(novel)",
+    "score": 13,
+    "descendants": 2,
+    "time": 1795824690,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673912",
+    "title": "GTA 6 Recompiled for WebGPU",
+    "url": "https://grandtheftgta.com/",
+    "score": 12,
+    "descendants": 7,
+    "time": 1795833616,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673254",
+    "title": "Stigler Diet",
+    "url": "https://en.wikipedia.org/wiki/Stigler_diet",
+    "score": 12,
+    "descendants": 3,
+    "time": 1795826816,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675517",
+    "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
+    "url": "https://unlab.run",
+    "score": 12,
+    "descendants": 1,
+    "time": 1795850778,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50678026",
+    "title": "Google will soon share Android developers' addresses publicly",
+    "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+    "score": 12,
+    "descendants": 0,
+    "time": 1795875824,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676448",
+    "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code more overoptimized",
+    "url": "https://minimaxir.com/2026/11/opus-fable/",
+    "score": 11,
+    "descendants": 2,
+    "time": 1795862972,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674965",
+    "title": "Claude has not been trained to sabotage work",
+    "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+    "score": 11,
+    "descendants": 2,
+    "time": 1795843274,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50678856",
+    "title": "Nami: Easy declarative package manager for Linux and macOS",
+    "url": "https://namios.dev/",
+    "score": 11,
+    "descendants": 0,
+    "time": 1795881023,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50673480",
+    "title": "Brain-implanted pigeons begin commercial aerial photography in Russia",
+    "url": "https://www.notebookcheck.net/Brain-implanted-pigeons-begin-commercial-aerial-photography-in-Russia-and-this-is-not-a-joke.1460624.0.html",
+    "score": 10,
+    "descendants": 2,
+    "time": 1795829132,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675857",
+    "title": "Women report bleeding and miscarriages after teargas by French police",
+    "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas",
+    "score": 10,
+    "descendants": 1,
+    "time": 1795855406,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50674861",
+    "title": "The Willis Tower in 150 Years",
+    "url": "https://interactive.wbez.org/curiouscity/willistower/",
+    "score": 10,
+    "descendants": 0,
+    "time": 1795842108,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50676517",
+    "title": "Nations Must Die",
+    "url": "https://marvindanig.com/blog/nations-must-die/",
+    "score": 9,
+    "descendants": 20,
+    "time": 1795863935,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675903",
+    "title": "Tencent's AI Drug Outperforms Wegovy at 1/10th Dosage in Animal Tests (Mice)",
+    "url": "https://www.chosun.com/english/industry-en/2026/11/26/6TSYNQAYTJGF7ATXYVJQIV2IHU/",
+    "score": 9,
+    "descendants": 1,
+    "time": 1795856009,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50678530",
+    "title": "Dark Web Answers API: Ask the Dark Web",
+    "url": "https://webz.io/products/dark-web-answers-api/",
+    "score": 9,
+    "descendants": 0,
+    "time": 1795879103,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50675033",
+    "title": "Earth Stays Above 2°C of Warming for Six Days in a Row",
+    "url": "https://www.natureworldnews.com/articles/74096/20261126/earth-stays-above-2c-warming-six-days-row-first-time-copernicus-data-show.htm",
+    "score": 9,
+    "descendants": 0,
+    "time": 1795843979,
+    "source": "hackernews"
+  }
+]
