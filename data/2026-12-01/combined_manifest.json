@@ -1,0 +1,552 @@
+[
+  {
+    "hn_id": "50722317",
+    "title": "Warren Buffett has died",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "score": 1359,
+    "descendants": 529,
+    "time": 1796166252,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50718402",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "score": 1158,
+    "descendants": 473,
+    "time": 1796147550,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50714945",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/2026",
+    "score": 748,
+    "descendants": 4,
+    "time": 1796132877,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50717648",
+    "title": "Michael Caine has died",
+    "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+    "score": 626,
+    "descendants": 166,
+    "time": 1796144952,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50712416",
+    "title": "Hetzner Inference API",
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "score": 536,
+    "descendants": 174,
+    "time": 1796115107,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50716305",
+    "title": "Cryptopocalypse",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "score": 530,
+    "descendants": 296,
+    "time": 1796139469,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50717444",
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "score": 499,
+    "descendants": 119,
+    "time": 1796144120,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50712373",
+    "title": "Bob's Company",
+    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "score": 489,
+    "descendants": 284,
+    "time": 1796114794,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50716345",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "score": 454,
+    "descendants": 336,
+    "time": 1796139710,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50713342",
+    "title": "Goals don't work. Rely on your values",
+    "url": "https://adam.ci/train/goals-do-not-work/",
+    "score": 447,
+    "descendants": 172,
+    "time": 1796122809,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50714812",
+    "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "score": 405,
+    "descendants": 173,
+    "time": 1796132175,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50708657",
+    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+    "url": "https://adventofpuzzles.io/",
+    "score": 374,
+    "descendants": 95,
+    "time": 1796083271,
+    "source": "hackernews"
+  },
+  {
+    "title": "The US Army is looking to turn its military bases into sites for AI data centers",
+    "url": "https://www.businessinsider.com/us-army-ai-data-centers-military-bases-fort-bragg-2026-11",
+    "reddit_id": "1ya3mwy",
+    "score": 368,
+    "num_comments": 53,
+    "date": "2026-12-01T13:43:35",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50717029",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "score": 355,
+    "descendants": 158,
+    "time": 1796142479,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50715275",
+    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+    "url": "https://hugo0.com/micromorts",
+    "score": 326,
+    "descendants": 170,
+    "time": 1796134439,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50712143",
+    "title": "C++ needs to catch up",
+    "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+    "score": 322,
+    "descendants": 332,
+    "time": 1796113080,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50709211",
+    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+    "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+    "score": 318,
+    "descendants": 191,
+    "time": 1796086251,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50717723",
+    "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+    "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+    "score": 306,
+    "descendants": 57,
+    "time": 1796145253,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50710269",
+    "title": "Clairic and Clairic-flash are now open-weight",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "score": 304,
+    "descendants": 61,
+    "time": 1796094538,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50718464",
+    "title": "Michael Caine has died",
+    "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+    "score": 289,
+    "descendants": 8,
+    "time": 1796147789,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50719485",
+    "title": "ATProto's private data protocol is now in beta",
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "score": 267,
+    "descendants": 120,
+    "time": 1796152057,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50722372",
+    "title": "Warren Buffett has died",
+    "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+    "score": 257,
+    "descendants": 2,
+    "time": 1796166556,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50720975",
+    "title": "GTA 6 and the weaponization of copyright",
+    "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+    "score": 256,
+    "descendants": 192,
+    "time": 1796158878,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50709585",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "score": 231,
+    "descendants": 41,
+    "time": 1796088871,
+    "source": "hackernews"
+  },
+  {
+    "title": "The Government Tested How Dangerous AI Could Get—Then Four ChatBots Helped Plan a Terrorist Attack",
+    "url": "https://www.popularmechanics.com/science/a74503402/ai-terrorist-attack-experiment/",
+    "reddit_id": "1y9orp0",
+    "score": 229,
+    "num_comments": 31,
+    "date": "2026-12-01T00:28:12",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50713966",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "score": 217,
+    "descendants": 183,
+    "time": 1796127180,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50710127",
+    "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "score": 211,
+    "descendants": 194,
+    "time": 1796093129,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50717614",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "score": 208,
+    "descendants": 51,
+    "time": 1796144787,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50713581",
+    "title": "Show HN: A GUI for polishing the text your coding agent writes",
+    "url": "https://draftmux.raine.dev/",
+    "score": 200,
+    "descendants": 93,
+    "time": 1796124590,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50709459",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "score": 194,
+    "descendants": 1,
+    "time": 1796087976,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50720734",
+    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "score": 185,
+    "descendants": 55,
+    "time": 1796157585,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50718410",
+    "title": "Amazon releases its first open-weight model, Ergo",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "score": 175,
+    "descendants": 4,
+    "time": 1796147577,
+    "source": "hackernews"
+  },
+  {
+    "title": "Database Leaks Expose 3.5 Billion Usernames, Passwords, and Documents | A pair of unsecured databases exposed sensitive information about hundreds of millions of people—including data that could let attackers “own” a victim’s digital life.",
+    "url": "https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online",
+    "reddit_id": "1y9x7g8",
+    "score": 167,
+    "num_comments": 11,
+    "date": "2026-12-01T07:36:41",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50711540",
+    "title": "Pegasus spyware maker registers as a Canadian lobby",
+    "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+    "score": 155,
+    "descendants": 35,
+    "time": 1796107574,
+    "source": "hackernews"
+  },
+  {
+    "title": "‘Slopaganda’ is Oxford’s Word of the Year",
+    "url": "https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli?utm_medium=social&amp;utm_campaign=missions&amp;utm_source=reddit",
+    "reddit_id": "1ya1u3k",
+    "score": 147,
+    "num_comments": 12,
+    "date": "2026-12-01T12:16:34",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50708988",
+    "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+    "url": "https://retrocomputing.stackexchange.com/questions/15611",
+    "score": 146,
+    "descendants": 59,
+    "time": 1796084871,
+    "source": "hackernews"
+  },
+  {
+    "title": "Spyware disguised as a network utility app sat on Apple's App Store for six months",
+    "url": "https://www.techspot.com/news/114760-spyware-disguised-network-utility-app-sat-apple-app.html",
+    "reddit_id": "1ya9qkf",
+    "score": 137,
+    "num_comments": 4,
+    "date": "2026-12-01T17:41:32",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50718594",
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "score": 131,
+    "descendants": 68,
+    "time": 1796148355,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50713737",
+    "title": "Baggins End",
+    "url": "https://www.bagginsend.net/",
+    "score": 105,
+    "descendants": 42,
+    "time": 1796125689,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50721160",
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "url": "https://caveman.so/news/introducing-caveling-2-mini",
+    "score": 97,
+    "descendants": 14,
+    "time": 1796160001,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50720630",
+    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+    "score": 92,
+    "descendants": 29,
+    "time": 1796157045,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50708911",
+    "title": "GPT-6 Astra sabotages AI safety efforts",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+    "score": 89,
+    "descendants": 36,
+    "time": 1796084535,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50721097",
+    "title": "The cost of a story, and how it’s gone since we removed the paywall",
+    "url": "https://www.sltrib.com/annual-report-2026/",
+    "score": 88,
+    "descendants": 33,
+    "time": 1796159661,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50718454",
+    "title": "Amazon Ergo",
+    "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+    "score": 80,
+    "descendants": 2,
+    "time": 1796147756,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50721809",
+    "title": "The Moat Is Sinking",
+    "url": "https://sharamp.com/personal/moat/",
+    "score": 79,
+    "descendants": 91,
+    "time": 1796163336,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50720969",
+    "title": "Unnatural Maths",
+    "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+    "score": 79,
+    "descendants": 41,
+    "time": 1796158851,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50718151",
+    "title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+    "url": "https://laravel.com/rust",
+    "score": 78,
+    "descendants": 13,
+    "time": 1796146756,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50710993",
+    "title": "Take care redacting WebP images",
+    "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+    "score": 77,
+    "descendants": 4,
+    "time": 1796101412,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50715208",
+    "title": "The invention of the supermarket",
+    "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+    "score": 72,
+    "descendants": 46,
+    "time": 1796134129,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50716586",
+    "title": "Why is pop culture dying?",
+    "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+    "score": 71,
+    "descendants": 107,
+    "time": 1796140801,
+    "source": "hackernews"
+  },
+  {
+    "title": "Millions of gamers help researchers identify a link between certain gut bacteria and IBD",
+    "url": "https://medicalxpress.com/news/2026-11-millions-gamers-link-gut-bacteria.html#goog_rewarded",
+    "reddit_id": "1yabjs4",
+    "score": 70,
+    "num_comments": 0,
+    "date": "2026-12-01T18:48:15",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50712458",
+    "title": "It seems a Gemini ban might not be limited to just Gemini",
+    "url": "https://flaviocopes.com/google-ai-account-bans/",
+    "score": 68,
+    "descendants": 25,
+    "time": 1796115429,
+    "source": "hackernews"
+  },
+  {
+    "title": "Researchers turn hair into EEG electrodes, with better signal quality than gel",
+    "url": "https://www.techspot.com/news/114746-researchers-turn-hair-eeg-electrodes-better-signal-quality.html",
+    "reddit_id": "1ya0j2z",
+    "score": 66,
+    "num_comments": 3,
+    "date": "2026-12-01T11:02:37",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50715415",
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "url": "https://gomodel.enterpilot.io/",
+    "score": 60,
+    "descendants": 34,
+    "time": 1796135092,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50710011",
+    "title": "From one Claude Code session to a team of agents",
+    "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+    "score": 59,
+    "descendants": 32,
+    "time": 1796092207,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50710315",
+    "title": "Claude silently prevents security camera code from describing ethnicity, age",
+    "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+    "score": 44,
+    "descendants": 12,
+    "time": 1796095000,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50711706",
+    "title": "RIP, Kovacs",
+    "url": "https://aphyr.com/posts/432-rip-kovacs",
+    "score": 43,
+    "descendants": 15,
+    "time": 1796109021,
+    "source": "hackernews"
+  },
+  {
+    "title": "Samsung Galaxy S25 Phones Face Possible US Import Ban In January 2027",
+    "url": "https://www.pcmag.com/news/samsung-galaxy-s25-phones-face-possible-us-import-ban-in-january-2027",
+    "reddit_id": "1ya55iy",
+    "score": 32,
+    "num_comments": 5,
+    "date": "2026-12-01T14:46:21",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "reddit_id": "1ya2q29",
+    "score": 22,
+    "num_comments": 0,
+    "date": "2026-12-01T13:01:35",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+    "reddit_id": "1ya3wma",
+    "score": 15,
+    "num_comments": 16,
+    "date": "2026-12-01T13:55:47",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  }
+]
