@@ -1,0 +1,455 @@
+[
+  {
+    "hn_id": "50755448",
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 864,
+    "descendants": 212,
+    "time": 1796350332,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754860",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "score": 752,
+    "descendants": 378,
+    "time": 1796345748,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756729",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "score": 404,
+    "descendants": 220,
+    "time": 1796361416,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756365",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "score": 322,
+    "descendants": 289,
+    "time": 1796357652,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757517",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "score": 303,
+    "descendants": 253,
+    "time": 1796369084,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757548",
+    "title": "Avoiding embarrassment is getting expensive",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "score": 290,
+    "descendants": 189,
+    "time": 1796369358,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50760520",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "score": 265,
+    "descendants": 114,
+    "time": 1796391338,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50758376",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "score": 261,
+    "descendants": 46,
+    "time": 1796375731,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50759957",
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+    "score": 210,
+    "descendants": 71,
+    "time": 1796387872,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50760374",
+    "title": "Why Aren't We Working Less?",
+    "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+    "score": 208,
+    "descendants": 296,
+    "time": 1796390518,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754549",
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "score": 193,
+    "descendants": 191,
+    "time": 1796343785,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50758542",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "score": 191,
+    "descendants": 88,
+    "time": 1796376853,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757204",
+    "title": "Future of Software Is Open Source",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "score": 179,
+    "descendants": 141,
+    "time": 1796366096,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50755297",
+    "title": "Am I a developer or just a good Googler? (2013)",
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+    "score": 142,
+    "descendants": 72,
+    "time": 1796348941,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756380",
+    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "score": 133,
+    "descendants": 6,
+    "time": 1796357826,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50759568",
+    "title": "Got PQC?",
+    "url": "https://www.gotpqc.com",
+    "score": 131,
+    "descendants": 79,
+    "time": 1796385020,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50761388",
+    "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+    "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+    "score": 121,
+    "descendants": 50,
+    "time": 1796395043,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756452",
+    "title": "Plain Text Accounting",
+    "url": "https://plaintextaccounting.org/",
+    "score": 114,
+    "descendants": 46,
+    "time": 1796358563,
+    "source": "hackernews"
+  },
+  {
+    "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+    "reddit_id": "1ycldbs",
+    "score": 84,
+    "num_comments": 4,
+    "date": "2026-12-04T10:56:27",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50760716",
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "score": 72,
+    "descendants": 47,
+    "time": 1796392324,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754649",
+    "title": "The post-quantum right answers for December 2026",
+    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+    "score": 47,
+    "descendants": 17,
+    "time": 1796344420,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754944",
+    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+    "url": "https://ctlogs.dev/",
+    "score": 38,
+    "descendants": 3,
+    "time": 1796346336,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756716",
+    "title": "The Profound Benefits of Disrupting Your Circadian Rhythm",
+    "url": "https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting",
+    "score": 37,
+    "descendants": 26,
+    "time": 1796361304,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50755775",
+    "title": "Qwen4 35B A3B – Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "score": 31,
+    "descendants": 1,
+    "time": 1796352906,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754468",
+    "title": "Is my website post-quantum?",
+    "url": "https://ismywebsitepostquantum.vercel.app/",
+    "score": 30,
+    "descendants": 7,
+    "time": 1796343283,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756441",
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "score": 28,
+    "descendants": 8,
+    "time": 1796358440,
+    "source": "hackernews"
+  },
+  {
+    "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+    "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03",
+    "reddit_id": "1ycm71n",
+    "score": 25,
+    "num_comments": 0,
+    "date": "2026-12-04T11:47:20",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50755200",
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "score": 24,
+    "descendants": 4,
+    "time": 1796348196,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756507",
+    "title": "An interactive reading of the leaked Windows XP source code",
+    "url": "https://lr0.org/blog/p/winxp/",
+    "score": 24,
+    "descendants": 2,
+    "time": 1796359115,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50758594",
+    "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
+    "score": 20,
+    "descendants": 3,
+    "time": 1796377219,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756998",
+    "title": "Earlier this year my 15 year old Google account was also disabled",
+    "url": "https://twitter.com/zmh/status/2127237396366328061",
+    "score": 19,
+    "descendants": 10,
+    "time": 1796364187,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50760200",
+    "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+    "url": "https://turaen.com/",
+    "score": 17,
+    "descendants": 3,
+    "time": 1796389547,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50761089",
+    "title": "Corruption and the Fall of the American Empire",
+    "url": "https://paulkrugman.substack.com/p/corruption-and-the-fall-of-the-american",
+    "score": 15,
+    "descendants": 8,
+    "time": 1796393749,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757104",
+    "title": "P-256 certificate authorities will be blocked by Google Chrome on March 15, 2027",
+    "url": "https://twitter.com/iangcarroll/status/2128716458159190202",
+    "score": 14,
+    "descendants": 2,
+    "time": 1796365107,
+    "source": "hackernews"
+  },
+  {
+    "title": "Scientists enlist Borderlands 3 players to make new discoveries about inflammatory bowel disease",
+    "url": "https://www.techspot.com/news/114814-scientists-enlist-borderlands-3-players-make-new-discoveries.html",
+    "reddit_id": "1ycomxj",
+    "score": 14,
+    "num_comments": 3,
+    "date": "2026-12-04T13:51:20",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50755342",
+    "title": "Chicago's Metra Prepares for Battery-Powered Trains",
+    "url": "https://spectrum.ieee.org/chicago-metra-train-battery-electric",
+    "score": 13,
+    "descendants": 4,
+    "time": 1796349338,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50755316",
+    "title": "Jensen Huang accused of having 'sold out' US during tense Senate hearing",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "score": 13,
+    "descendants": 0,
+    "time": 1796349096,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50760205",
+    "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked",
+    "url": "https://theintercept.com/2026/12/02/israel-gaza-myanmar-rohingya-genocide/WasFoundGuiltyofGenocide.IsraelSupportersArePanicked.",
+    "score": 12,
+    "descendants": 4,
+    "time": 1796389562,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50759715",
+    "title": "Nami: New easy package manager for macOS and Linux",
+    "url": "https://namios.dev/",
+    "score": 12,
+    "descendants": 1,
+    "time": 1796386172,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50759078",
+    "title": "Two intact royal tombs discovered in Guatemalan jungle",
+    "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+    "score": 11,
+    "descendants": 4,
+    "time": 1796381028,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756589",
+    "title": "Woolworths Data Breach (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+    "score": 11,
+    "descendants": 3,
+    "time": 1796359841,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754773",
+    "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
+    "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
+    "score": 9,
+    "descendants": 3,
+    "time": 1796345203,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50760177",
+    "title": "Supreme Court rules against parent challenging vaccine laws on religious grounds",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+    "score": 9,
+    "descendants": 2,
+    "time": 1796389400,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754487",
+    "title": "Microsoft Should Watch the Expanse",
+    "url": "https://idiallo.com/blog/microsoft-should-watch-the-expanse",
+    "score": 9,
+    "descendants": 1,
+    "time": 1796343353,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757498",
+    "title": "Zoho stops training developers because it doesn't think they'll get jobs",
+    "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+    "score": 9,
+    "descendants": 0,
+    "time": 1796368884,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50755000",
+    "title": "eBPFOS: Compile Linux into eBPF and make it a dynamically composable OS",
+    "url": "https://github.com/eunomia-bpf/ebpfos",
+    "score": 9,
+    "descendants": 0,
+    "time": 1796346770,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50754869",
+    "title": "Post-Literate Society",
+    "url": "https://en.wikipedia.org/wiki/Post-literate_society",
+    "score": 9,
+    "descendants": 0,
+    "time": 1796345781,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50756789",
+    "title": "Woolworths cyber breach exposes data of 14M customers",
+    "url": "https://www.news.com.au/technology/online/hacking/woolworths-cyber-breach-exposes-data-of-14-million-customers/news-story/de1d6c56ababd846ef1b5a7ec69baea0",
+    "score": 8,
+    "descendants": 6,
+    "time": 1796362106,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50755051",
+    "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
+    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+    "score": 8,
+    "descendants": 3,
+    "time": 1796347050,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50757266",
+    "title": "Google cannot index Blogger.com. Bing can. But it is Blogspot's bug",
+    "url": "https://software.mihvoi.org/2026/11/how-to-fix-google-not-indexing-blogger-blog.html",
+    "score": 8,
+    "descendants": 2,
+    "time": 1796366582,
+    "source": "hackernews"
+  }
+]
