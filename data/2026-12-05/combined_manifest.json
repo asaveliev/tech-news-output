@@ -1,0 +1,492 @@
+[
+  {
+    "hn_id": "50768834",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "score": 746,
+    "descendants": 374,
+    "time": 1796430762,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772169",
+    "title": "Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "score": 704,
+    "descendants": 324,
+    "time": 1796467313,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770970",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "score": 537,
+    "descendants": 243,
+    "time": 1796453059,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50771319",
+    "title": "California to require businesses to provide customers with human support",
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "score": 396,
+    "descendants": 238,
+    "time": 1796457658,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769342",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "score": 240,
+    "descendants": 148,
+    "time": 1796435773,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769052",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "score": 218,
+    "descendants": 150,
+    "time": 1796432570,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770612",
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "score": 199,
+    "descendants": 95,
+    "time": 1796448580,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770393",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "score": 196,
+    "descendants": 69,
+    "time": 1796446369,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772977",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "score": 191,
+    "descendants": 80,
+    "time": 1796475067,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770294",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "score": 176,
+    "descendants": 70,
+    "time": 1796445293,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770896",
+    "title": "NSA, NIST, and post-quantum cryptography (2022)",
+    "url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "score": 172,
+    "descendants": 19,
+    "time": 1796452176,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772179",
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "score": 168,
+    "descendants": 88,
+    "time": 1796467398,
+    "source": "hackernews"
+  },
+  {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "url": "https://www.cnbc.com/amp/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "reddit_id": "1ydhd6a",
+    "score": 168,
+    "num_comments": 4,
+    "date": "2026-12-05T13:06:06",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50769304",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "score": 160,
+    "descendants": 58,
+    "time": 1796435321,
+    "source": "hackernews"
+  },
+  {
+    "title": "Laser drill melts hard rock to unlock geothermal power almost anywhere",
+    "url": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
+    "reddit_id": "1yd77kv",
+    "score": 124,
+    "num_comments": 15,
+    "date": "2026-12-05T03:11:22",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50773224",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "score": 98,
+    "descendants": 97,
+    "time": 1796476795,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769076",
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "score": 97,
+    "descendants": 1,
+    "time": 1796432931,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773516",
+    "title": "Website where an animated cat generates your password",
+    "url": "https://www.catpassword.com",
+    "score": 90,
+    "descendants": 28,
+    "time": 1796478589,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773686",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "score": 87,
+    "descendants": 43,
+    "time": 1796479466,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770069",
+    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+    "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+    "score": 62,
+    "descendants": 78,
+    "time": 1796442834,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769564",
+    "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+    "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+    "score": 53,
+    "descendants": 3,
+    "time": 1796438001,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772881",
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "score": 52,
+    "descendants": 5,
+    "time": 1796474241,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769329",
+    "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+    "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+    "score": 39,
+    "descendants": 3,
+    "time": 1796435652,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769114",
+    "title": "Millennium Prize Problems Update",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+    "score": 38,
+    "descendants": 15,
+    "time": 1796433334,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772629",
+    "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+    "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+    "score": 36,
+    "descendants": 67,
+    "time": 1796471873,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770684",
+    "title": "Pipedream Cybersecurity Incident",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "score": 36,
+    "descendants": 6,
+    "time": 1796449422,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773105",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "score": 33,
+    "descendants": 17,
+    "time": 1796475968,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772972",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "url": "https://github.com/microtun/microtun-boot",
+    "score": 32,
+    "descendants": 10,
+    "time": 1796475049,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772060",
+    "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+    "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+    "score": 31,
+    "descendants": 9,
+    "time": 1796465951,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773964",
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "score": 26,
+    "descendants": 0,
+    "time": 1796481248,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769777",
+    "title": "Cannabis smoking probably causes cancer, WHO research agency says",
+    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
+    "score": 24,
+    "descendants": 12,
+    "time": 1796439817,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772047",
+    "title": "Smoking cannabis probably causes cancer, says World Health Organization",
+    "url": "https://www.theguardian.com/society/2026/dec/04/smoking-cannabis-probably-causes-cancer-says-world-health-organization",
+    "score": 21,
+    "descendants": 14,
+    "time": 1796465811,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772373",
+    "title": "I'm Done Playing with My Python",
+    "url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+    "score": 20,
+    "descendants": 25,
+    "time": 1796469680,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772431",
+    "title": "Power of Nix but it's YAML (macOS and Linux)",
+    "url": "https://namios.dev/",
+    "score": 17,
+    "descendants": 10,
+    "time": 1796470272,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50772813",
+    "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+    "url": "https://github.com/jiaminres/drop-the-ffn",
+    "score": 17,
+    "descendants": 1,
+    "time": 1796473526,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770557",
+    "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+    "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+    "score": 17,
+    "descendants": 0,
+    "time": 1796447886,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50774280",
+    "title": "Pond – A Linux Operating System",
+    "url": "https://www.butterfly.so/pond",
+    "score": 16,
+    "descendants": 5,
+    "time": 1796483300,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769779",
+    "title": "John Bolton Is Sentenced to 6 Months in Prison for Mishandling Classified Info",
+    "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+    "score": 15,
+    "descendants": 12,
+    "time": 1796439823,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769528",
+    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+    "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+    "score": 15,
+    "descendants": 4,
+    "time": 1796437700,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50774533",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "score": 15,
+    "descendants": 3,
+    "time": 1796484847,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773255",
+    "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+    "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/",
+    "score": 14,
+    "descendants": 1,
+    "time": 1796477022,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770587",
+    "title": "Tailscale: Post-Quantum Cryptography",
+    "url": "https://tailscale.com/docs/concepts/post-quantum-cryptography",
+    "score": 14,
+    "descendants": 0,
+    "time": 1796448177,
+    "source": "hackernews"
+  },
+  {
+    "title": "This new material could make carbon capture dramatically cheaper by cutting the energy needed to run it",
+    "url": "https://www.techspot.com/news/112277-new-material-could-make-carbon-capture-dramatically-cheaper.html",
+    "reddit_id": "1ydi8de",
+    "score": 14,
+    "num_comments": 1,
+    "date": "2026-12-05T13:50:21",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50770145",
+    "title": "Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC",
+    "url": "https://twitter.com/Polymarket/status/2128903743504629762",
+    "score": 13,
+    "descendants": 3,
+    "time": 1796443550,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50774350",
+    "title": "Nepotism at Anthropic",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+    "score": 13,
+    "descendants": 1,
+    "time": 1796483766,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770682",
+    "title": "OpenAI hasn't proved P=BQP",
+    "url": "https://twitter.com/markchen90/status/2129032404861907422",
+    "score": 13,
+    "descendants": 0,
+    "time": 1796449405,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770129",
+    "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+    "score": 12,
+    "descendants": 2,
+    "time": 1796443365,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50769755",
+    "title": "G.Skill's Site Appears to Have Been Hijacked to Serve Malware",
+    "url": "https://www.pcmag.com/news/gskills-site-appears-to-have-been-hijacked-to-serve-malware",
+    "score": 12,
+    "descendants": 2,
+    "time": 1796439671,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773153",
+    "title": "Software Purpose Built for Nix",
+    "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+    "score": 12,
+    "descendants": 0,
+    "time": 1796476263,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50771146",
+    "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression",
+    "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+    "score": 12,
+    "descendants": 0,
+    "time": 1796455472,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770186",
+    "title": "SK Hynix drops plans for $45B chip factory in New York",
+    "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/",
+    "score": 12,
+    "descendants": 0,
+    "time": 1796444071,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50773634",
+    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+    "score": 11,
+    "descendants": 2,
+    "time": 1796479202,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50770223",
+    "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+    "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+    "score": 11,
+    "descendants": 0,
+    "time": 1796444533,
+    "source": "hackernews"
+  },
+  {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+    "reddit_id": "1ydki91",
+    "score": 7,
+    "num_comments": 1,
+    "date": "2026-12-05T15:31:13",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  }
+]
