@@ -1,0 +1,484 @@
+[
+  {
+    "hn_id": "50818064",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "score": 730,
+    "descendants": 205,
+    "time": 1796787024,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826306",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "score": 505,
+    "descendants": 155,
+    "time": 1796840207,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50825765",
+    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+    "score": 480,
+    "descendants": 329,
+    "time": 1796837944,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50818663",
+    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "score": 467,
+    "descendants": 242,
+    "time": 1796792886,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50823377",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "score": 438,
+    "descendants": 154,
+    "time": 1796828398,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826766",
+    "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "score": 319,
+    "descendants": 154,
+    "time": 1796841830,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50825254",
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "score": 315,
+    "descendants": 106,
+    "time": 1796835707,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50816784",
+    "title": "GameStop exits its entire Bitcoin position at below purchase price",
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "score": 298,
+    "descendants": 207,
+    "time": 1796776334,
+    "source": "hackernews"
+  },
+  {
+    "title": "Thousands of Visa and Mastercard payment cards and CVVs stolen after hackers launch inexpensive AI-enabled cyberattacks",
+    "url": "https://tech.yahoo.com/cybersecurity/articles/thousands-visa-mastercard-payment-cards-192500668.html?guccounter=1",
+    "reddit_id": "1ygijiy",
+    "score": 243,
+    "num_comments": 17,
+    "date": "2026-12-09T05:36:57",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50827884",
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "score": 228,
+    "descendants": 65,
+    "time": 1796846107,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50818230",
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "score": 218,
+    "descendants": 27,
+    "time": 1796788794,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826435",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "score": 216,
+    "descendants": 75,
+    "time": 1796840652,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826852",
+    "title": "France bill would jail Monero and crypto-mixer users for five years",
+    "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+    "score": 199,
+    "descendants": 171,
+    "time": 1796842107,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50825328",
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "score": 192,
+    "descendants": 182,
+    "time": 1796835981,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50823972",
+    "title": "Hetzner threatened to lock out BetterStack",
+    "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+    "score": 189,
+    "descendants": 172,
+    "time": 1796830871,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50819142",
+    "title": "The Intel 8087 chip: logarithm algorithms",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "score": 160,
+    "descendants": 37,
+    "time": 1796797727,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50822639",
+    "title": "SwiftCrossUI",
+    "url": "https://swiftcrossui.dev",
+    "score": 145,
+    "descendants": 41,
+    "time": 1796824677,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826406",
+    "title": "Proofs for Free",
+    "url": "https://elm-lang.org/news/proofs-for-free",
+    "score": 131,
+    "descendants": 38,
+    "time": 1796840571,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50821821",
+    "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+    "url": "https://arxiv.org/abs/2612.13694",
+    "score": 124,
+    "descendants": 107,
+    "time": 1796819653,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50823054",
+    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+    "score": 114,
+    "descendants": 163,
+    "time": 1796826813,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50818260",
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "url": "https://daemonless.io/",
+    "score": 114,
+    "descendants": 14,
+    "time": 1796789102,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50816789",
+    "title": "AI made me quit my developer career",
+    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+    "score": 109,
+    "descendants": 122,
+    "time": 1796776398,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50816582",
+    "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+    "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+    "score": 107,
+    "descendants": 51,
+    "time": 1796774629,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50820041",
+    "title": "We Are All Playable Characters",
+    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+    "score": 95,
+    "descendants": 78,
+    "time": 1796804708,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50825485",
+    "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+    "score": 85,
+    "descendants": 35,
+    "time": 1796836664,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50827147",
+    "title": "GPUI Has Its Own Repository",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "score": 80,
+    "descendants": 16,
+    "time": 1796843135,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828791",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "score": 75,
+    "descendants": 89,
+    "time": 1796850142,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828826",
+    "title": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
+    "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+    "score": 69,
+    "descendants": 45,
+    "time": 1796850289,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50818487",
+    "title": "SQLite 3.55.0",
+    "url": "https://www.sqlite.org/changes.html",
+    "score": 66,
+    "descendants": 5,
+    "time": 1796791334,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50826329",
+    "title": "Trump is using a children's privacy payout to build a monument to himself",
+    "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
+    "score": 63,
+    "descendants": 28,
+    "time": 1796840311,
+    "source": "hackernews"
+  },
+  {
+    "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees — 21mm of pads provide contact to case's metal chassis, dissipating heat",
+    "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+    "reddit_id": "1ygwudw",
+    "score": 62,
+    "num_comments": 23,
+    "date": "2026-12-09T18:16:14",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50818115",
+    "title": "Apple launches iPhone which can be restricted remotely for missed payments",
+    "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+    "score": 61,
+    "descendants": 65,
+    "time": 1796787564,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828710",
+    "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+    "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+    "score": 59,
+    "descendants": 22,
+    "time": 1796849783,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828924",
+    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+    "score": 59,
+    "descendants": 13,
+    "time": 1796850735,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50819079",
+    "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+    "url": "https://www.anthropic.com/legal/aup",
+    "score": 55,
+    "descendants": 4,
+    "time": 1796797105,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50822139",
+    "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+    "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+    "score": 54,
+    "descendants": 51,
+    "time": 1796821733,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828982",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "score": 52,
+    "descendants": 13,
+    "time": 1796851005,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50829167",
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "url": "https://olo-desktop.com/",
+    "score": 49,
+    "descendants": 18,
+    "time": 1796851784,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50823465",
+    "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+    "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+    "score": 49,
+    "descendants": 6,
+    "time": 1796828796,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50824941",
+    "title": "AI's water use is colossal – scientists are now revealing just how big",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8",
+    "score": 48,
+    "descendants": 49,
+    "time": 1796834600,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50824594",
+    "title": "HashiCorp has identified unauthorized access within the Terraform Cloud",
+    "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+    "score": 44,
+    "descendants": 2,
+    "time": 1796833372,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50816886",
+    "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+    "score": 38,
+    "descendants": 10,
+    "time": 1796777155,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828392",
+    "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "score": 36,
+    "descendants": 11,
+    "time": 1796848465,
+    "source": "hackernews"
+  },
+  {
+    "title": "Electric roads that charge EVs are being tested in France, Florida, and Japan",
+    "url": "https://www.techspot.com/news/114872-electric-roads-charge-evs-tested-france-florida-japan.html",
+    "reddit_id": "1ygqyre",
+    "score": 33,
+    "num_comments": 10,
+    "date": "2026-12-09T14:12:18",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50821274",
+    "title": "Crypto world turns on Cloudflare's CEO",
+    "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+    "score": 32,
+    "descendants": 4,
+    "time": 1796815459,
+    "source": "hackernews"
+  },
+  {
+    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+    "reddit_id": "1ygihbm",
+    "score": 32,
+    "num_comments": 3,
+    "date": "2026-12-09T05:33:12",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50824999",
+    "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
+    "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
+    "score": 27,
+    "descendants": 3,
+    "time": 1796834785,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50819199",
+    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+    "score": 26,
+    "descendants": 27,
+    "time": 1796798225,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50824891",
+    "title": "Microsoft enabling surveillance of Palestinians via Dutch data center",
+    "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+    "score": 23,
+    "descendants": 2,
+    "time": 1796834431,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50828344",
+    "title": "Plants That Live Off Fungi",
+    "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+    "score": 22,
+    "descendants": 1,
+    "time": 1796848176,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50824844",
+    "title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+    "score": 20,
+    "descendants": 2,
+    "time": 1796834254,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50820622",
+    "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+    "url": "https://twitter.com/redp314/status/2130027338125721705",
+    "score": 20,
+    "descendants": 0,
+    "time": 1796810127,
+    "source": "hackernews"
+  },
+  {
+    "title": "South Africa’s ports operator races to restore container terminal operations after cyberattack",
+    "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
+    "reddit_id": "1ygiuby",
+    "score": 11,
+    "num_comments": 0,
+    "date": "2026-12-09T05:55:37",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  }
+]
