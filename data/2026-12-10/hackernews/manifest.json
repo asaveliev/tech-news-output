@@ -1,0 +1,443 @@
+[
+  {
+    "hn_id": "50837118",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "score": 2860,
+    "descendants": 785,
+    "time": 1796904695,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50836021",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "score": 1075,
+    "descendants": 655,
+    "time": 1796897433,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50836606",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "score": 869,
+    "descendants": 378,
+    "time": 1796901294,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "score": 622,
+    "descendants": 87,
+    "time": 1796907021,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843242",
+    "title": "Worst Car Rental Ever",
+    "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+    "score": 519,
+    "descendants": 277,
+    "time": 1796931876,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50833569",
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "score": 503,
+    "descendants": 176,
+    "time": 1796877550,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50833479",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "score": 421,
+    "descendants": 330,
+    "time": 1796876675,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50841026",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "score": 388,
+    "descendants": 222,
+    "time": 1796923054,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842022",
+    "title": "Private equity is making pet care worse, vets and owners say",
+    "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+    "score": 348,
+    "descendants": 262,
+    "time": 1796927125,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843712",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "score": 331,
+    "descendants": 193,
+    "time": 1796933586,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50832741",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "score": 329,
+    "descendants": 217,
+    "time": 1796870375,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842707",
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "score": 327,
+    "descendants": 191,
+    "time": 1796929905,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50838361",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "score": 260,
+    "descendants": 39,
+    "time": 1796911456,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50835942",
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "score": 257,
+    "descendants": 254,
+    "time": 1796896828,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843521",
+    "title": "Attention really is all you need",
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "score": 257,
+    "descendants": 111,
+    "time": 1796932907,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50844068",
+    "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+    "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+    "score": 245,
+    "descendants": 136,
+    "time": 1796935114,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831882",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "score": 229,
+    "descendants": 55,
+    "time": 1796865032,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831338",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "score": 218,
+    "descendants": 98,
+    "time": 1796861433,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831834",
+    "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+    "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+    "score": 208,
+    "descendants": 99,
+    "time": 1796864559,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50837317",
+    "title": "Unpatched Critical Vulnerabilities in Orjson",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "score": 193,
+    "descendants": 44,
+    "time": 1796905936,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50835309",
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "score": 189,
+    "descendants": 87,
+    "time": 1796891640,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842081",
+    "title": "Evangelion UI",
+    "url": "https://www.ff.bio/ui/evangelion",
+    "score": 185,
+    "descendants": 39,
+    "time": 1796927333,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842801",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+    "score": 184,
+    "descendants": 144,
+    "time": 1796930227,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842509",
+    "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+    "url": "https://twitter.com/superalesha/status/2130956967006908910",
+    "score": 170,
+    "descendants": 150,
+    "time": 1796929151,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50837498",
+    "title": "Programming Vehicles in Games",
+    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+    "score": 169,
+    "descendants": 47,
+    "time": 1796906931,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50835779",
+    "title": "Stolen ebike recovery, the FLIT way",
+    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "score": 158,
+    "descendants": 157,
+    "time": 1796895458,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831621",
+    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "score": 158,
+    "descendants": 84,
+    "time": 1796863114,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843120",
+    "title": "Grafana introduces open-weight models for Observability",
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "score": 135,
+    "descendants": 10,
+    "time": 1796931457,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50834526",
+    "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+    "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+    "score": 130,
+    "descendants": 17,
+    "time": 1796885464,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50838714",
+    "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+    "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+    "score": 119,
+    "descendants": 32,
+    "time": 1796913073,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50844197",
+    "title": "Bring back netbooks please",
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
+    "score": 117,
+    "descendants": 130,
+    "time": 1796935723,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50841671",
+    "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+    "score": 117,
+    "descendants": 82,
+    "time": 1796925836,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843876",
+    "title": "Visualizing code helps a lot",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "score": 116,
+    "descendants": 54,
+    "time": 1796934297,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831582",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "score": 113,
+    "descendants": 50,
+    "time": 1796862877,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50835970",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+    "score": 105,
+    "descendants": 23,
+    "time": 1796897047,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831660",
+    "title": "The x86-64 levels do not match the hardware",
+    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+    "score": 102,
+    "descendants": 70,
+    "time": 1796863403,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50840859",
+    "title": "What 490k people told Anthropic they want from AI",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "score": 87,
+    "descendants": 136,
+    "time": 1796922263,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50842439",
+    "title": "Claude likes to silently change your contracts",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+    "score": 82,
+    "descendants": 14,
+    "time": 1796928946,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50839045",
+    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+    "url": "https://whyileftgoogle.ai/",
+    "score": 80,
+    "descendants": 134,
+    "time": 1796914663,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843600",
+    "title": "German restaurant serves up the full grandma experience",
+    "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+    "score": 79,
+    "descendants": 45,
+    "time": 1796933121,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843623",
+    "title": "MyTcl Is a Tcl/Tk IDE",
+    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+    "score": 79,
+    "descendants": 19,
+    "time": 1796933195,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50834014",
+    "title": "Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+    "url": "https://app.ekkow.com/1503513640285438903",
+    "score": 78,
+    "descendants": 10,
+    "time": 1796881412,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50831638",
+    "title": "USDA Hires Palantir to Surveil Its Employees",
+    "url": "https://newrepublic.com/post/218764/usda-palantir-track-employees-without-telling-anyone",
+    "score": 72,
+    "descendants": 11,
+    "time": 1796863260,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50834275",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "url": "https://github.com/apple-aiml-research/ml-simplefold",
+    "score": 72,
+    "descendants": 5,
+    "time": 1796883601,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843159",
+    "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "score": 67,
+    "descendants": 10,
+    "time": 1796931570,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50838201",
+    "title": "House passes bill that would ban lawmakers from buying stocks",
+    "url": "https://text.npr.org/nx-s1-6070728",
+    "score": 65,
+    "descendants": 19,
+    "time": 1796910606,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50833907",
+    "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+    "url": "https://awill.co/uwb-pt1",
+    "score": 64,
+    "descendants": 18,
+    "time": 1796880376,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50845570",
+    "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+    "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+    "score": 64,
+    "descendants": 13,
+    "time": 1796941442,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50843169",
+    "title": "Art is best seen in person",
+    "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+    "score": 62,
+    "descendants": 40,
+    "time": 1796931609,
+    "source": "hackernews"
+  }
+]
