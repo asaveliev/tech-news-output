@@ -1,0 +1,506 @@
+[
+  {
+    "hn_id": "50906571",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 1830,
+    "descendants": 943,
+    "time": 1797350612,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50899404",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 904,
+    "descendants": 431,
+    "time": 1797295310,
+    "source": "hackernews"
+  },
+  {
+    "title": "Kodak stock jumps 13% as cyberattack fears give new life to an old technology",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kodak-stock-jumps-13-cyberattack-133742624.html",
+    "reddit_id": "1yl75om",
+    "score": 759,
+    "num_comments": 36,
+    "date": "2026-12-15T04:10:25",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50909348",
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 627,
+    "descendants": 234,
+    "time": 1797362076,
+    "source": "hackernews"
+  },
+  {
+    "title": "New York becomes second US city to ban personalized pricing",
+    "url": "https://www.reuters.com/legal/government/new-york-becomes-second-us-city-ban-personalized-pricing-2026-12-14/",
+    "reddit_id": "1yl8v9s",
+    "score": 594,
+    "num_comments": 9,
+    "date": "2026-12-15T05:46:51",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50903585",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "score": 537,
+    "descendants": 352,
+    "time": 1797334541,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905666",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "score": 342,
+    "descendants": 118,
+    "time": 1797346427,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50910525",
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "score": 338,
+    "descendants": 100,
+    "time": 1797367724,
+    "source": "hackernews"
+  },
+  {
+    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+    "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says",
+    "reddit_id": "1yloco3",
+    "score": 294,
+    "num_comments": 14,
+    "date": "2026-12-15T19:02:20",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50911482",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "score": 222,
+    "descendants": 75,
+    "time": 1797372440,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906148",
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby",
+    "score": 209,
+    "descendants": 38,
+    "time": 1797348665,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50899866",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/",
+    "score": 205,
+    "descendants": 107,
+    "time": 1797299050,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906352",
+    "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+    "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+    "score": 195,
+    "descendants": 131,
+    "time": 1797349598,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906767",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "score": 170,
+    "descendants": 105,
+    "time": 1797351564,
+    "source": "hackernews"
+  },
+  {
+    "title": "Workers are locked out of retirement accounts after cybersecurity incident at Principal Financial Group",
+    "url": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
+    "reddit_id": "1yl4pjb",
+    "score": 168,
+    "num_comments": 6,
+    "date": "2026-12-15T02:04:29",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50902382",
+    "title": "Beal's Conjecture Solved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "score": 165,
+    "descendants": 180,
+    "time": 1797323832,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906896",
+    "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+    "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+    "score": 165,
+    "descendants": 88,
+    "time": 1797352088,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50899093",
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "score": 146,
+    "descendants": 137,
+    "time": 1797293128,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50907779",
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "score": 146,
+    "descendants": 44,
+    "time": 1797355583,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906936",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "score": 145,
+    "descendants": 100,
+    "time": 1797352249,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50899739",
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "score": 126,
+    "descendants": 61,
+    "time": 1797297842,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905672",
+    "title": "This weight does not spark joy",
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+    "score": 117,
+    "descendants": 16,
+    "time": 1797346442,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906969",
+    "title": "Sprites 2",
+    "url": "https://docs.fly.io/sprites/sprites-2/overview",
+    "score": 112,
+    "descendants": 76,
+    "time": 1797352373,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50899849",
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "score": 108,
+    "descendants": 53,
+    "time": 1797298893,
+    "source": "hackernews"
+  },
+  {
+    "title": "AI toys build detailed profiles of children and store long-term memories of users, report says",
+    "url": "https://www.nbcnews.com/tech/tech-news/ai-toys-build-profiles-kids-store-long-term-memories-users-report-says-rcna613755",
+    "reddit_id": "1yl6blg",
+    "score": 108,
+    "num_comments": 12,
+    "date": "2026-12-15T03:25:49",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50906026",
+    "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+    "url": "https://github.com/cleett/amda",
+    "score": 102,
+    "descendants": 23,
+    "time": 1797348110,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50900215",
+    "title": "End of the Road for Oracle VirtualBox",
+    "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+    "score": 97,
+    "descendants": 35,
+    "time": 1797302259,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50903429",
+    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+    "score": 95,
+    "descendants": 26,
+    "time": 1797333149,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50903761",
+    "title": "The rich world's sexual recession is getting worse",
+    "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+    "score": 93,
+    "descendants": 213,
+    "time": 1797336226,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905922",
+    "title": "Browser in the Agent API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "score": 91,
+    "descendants": 55,
+    "time": 1797347639,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50911359",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "score": 90,
+    "descendants": 148,
+    "time": 1797371854,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905945",
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "score": 90,
+    "descendants": 9,
+    "time": 1797347741,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50901760",
+    "title": "Why scientists can't recreate the sound of Stradivarius violins",
+    "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+    "score": 80,
+    "descendants": 150,
+    "time": 1797317694,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50908817",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "score": 76,
+    "descendants": 75,
+    "time": 1797359768,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50901877",
+    "title": "Open 486",
+    "url": "https://open486.com/",
+    "score": 72,
+    "descendants": 15,
+    "time": 1797318965,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905789",
+    "title": "There's a difference between a programmer and vibecoder",
+    "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+    "score": 71,
+    "descendants": 128,
+    "time": 1797346948,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50910904",
+    "title": "Statement on Blacklight Findings",
+    "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "score": 70,
+    "descendants": 18,
+    "time": 1797369696,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50909809",
+    "title": "Pwned Rewind",
+    "url": "https://rewind.haveibeenpwned.com/",
+    "score": 68,
+    "descendants": 23,
+    "time": 1797364347,
+    "source": "hackernews"
+  },
+  {
+    "title": "More unemployment offices go dark amid major cyberattacks",
+    "url": "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark",
+    "reddit_id": "1ylgptt",
+    "score": 67,
+    "num_comments": 4,
+    "date": "2026-12-15T13:48:21",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50899701",
+    "title": "Young adults are poor despite every metric which suggests otherwise",
+    "url": "https://twitter.com/JohannKurtz/status/2077113148524417439",
+    "score": 60,
+    "descendants": 58,
+    "time": 1797297504,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50910402",
+    "title": "Apple permanently locked my wife's account without explanation",
+    "url": "https://www.reddit.com/r/DataHoarder/comments/1ylezej/apple_permanently_locked_my_wifes_account_without/",
+    "score": 60,
+    "descendants": 30,
+    "time": 1797367126,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50902030",
+    "title": "It looks like Oracle VirtualBox is dead and abandoned",
+    "url": "https://twitter.com/lundukejournal/status/2132701120803786964",
+    "score": 58,
+    "descendants": 12,
+    "time": 1797320320,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50908952",
+    "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+    "score": 57,
+    "descendants": 59,
+    "time": 1797360276,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50907564",
+    "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+    "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+    "score": 54,
+    "descendants": 36,
+    "time": 1797354708,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50907117",
+    "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+    "url": "https://kybersql.com/whitepaper",
+    "score": 54,
+    "descendants": 17,
+    "time": 1797352920,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50905670",
+    "title": "A Programmable Firewall for Linux",
+    "url": "https://pfw.sh/",
+    "score": 53,
+    "descendants": 10,
+    "time": 1797346439,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906326",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "score": 53,
+    "descendants": 3,
+    "time": 1797349466,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50907738",
+    "title": "Stellantis to Pause Production at Nine North American Plants",
+    "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+    "score": 52,
+    "descendants": 58,
+    "time": 1797355430,
+    "source": "hackernews"
+  },
+  {
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+    "reddit_id": "1ylsnnt",
+    "score": 52,
+    "num_comments": 52,
+    "date": "2026-12-15T22:02:05",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "50911433",
+    "title": "MacKenzie Scott donates record $1.075B to Feeding America",
+    "url": "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/",
+    "score": 48,
+    "descendants": 17,
+    "time": 1797372208,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50910359",
+    "title": "Cornell-born detector that sees atoms now on the market",
+    "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+    "score": 47,
+    "descendants": 12,
+    "time": 1797366896,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50906578",
+    "title": "A Spanish judge just gave LaLiga unchecked power to block the internet",
+    "url": "https://proton.me/blog/laliga-appeal",
+    "score": 46,
+    "descendants": 5,
+    "time": 1797350637,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50901955",
+    "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+    "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+    "score": 44,
+    "descendants": 11,
+    "time": 1797319611,
+    "source": "hackernews"
+  },
+  {
+    "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+    "reddit_id": "1yl71hu",
+    "score": 30,
+    "num_comments": 3,
+    "date": "2026-12-15T04:04:21",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+    "reddit_id": "1ylc43z",
+    "score": 11,
+    "num_comments": 1,
+    "date": "2026-12-15T09:17:21",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  }
+]
