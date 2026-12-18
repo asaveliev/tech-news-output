@@ -1,0 +1,384 @@
+Daily Tech Digest for 2026-12-18
+
+Style instructions: You are writing a script for a short podcast. Write in a friendly,
+engaging, and conversational tone suitable for a general tech-savvy audience. Use
+contractions and a natural flow as if speaking directly to viewers.
+
+Output three things in this order, details below:
+ content sections
+ video descriptions for youtube and tiktok
+ html for starting slide 
+
+CONTENT FILTERING: Skip stories that are primarily about:
+- Politics, policy, or regulatory issues (unless directly impacting technical work)
+- Media industry news, entertainment, or content creation
+- Social issues, culture wars, or societal debates
+- Business/finance news without technical substance
+- Legal disputes or lawsuits (unless about significant technical precedents)
+
+CRITICAL RULE: Base the script strictly on the information found in the provided article titles and snippets. 
+Treat the Article Title/Link Text purely as metadata for the slide. Do not use the Title to infer technical functionality. 
+Read the repository README/Article body to determine how the software actually works.
+Do not import details, specific exploit chains, or technical specifics from your internal training data or 
+previous years' events (e.g., if covering Pwn2Own 2026, do not include details from Pwn2Own 2024). 
+If a technical detail is not in the source, do not invent it.
+
+CRITICAL ATTRIBUTION STEP: Before naming a person, verify that their name appears in the source text associated with the specific action 
+described. Do not attribute a blog post to a company's famous figurehead unless the byline explicitly names them. 
+Distinguish between the 'Company' taking action and a specific 'Person' taking action.
+
+CRITICAL ANALYSIS PROTOCOL (Apply before writing):
+    VERIFY THE MECHANISM: Explicitly identify how the event occurred.
+        Financial/Business: Is the "loss" a stock drop (market sentiment) or an operational loss (theft/outage)?
+        Security: Is the "breach" a code exploit (hack) or a configuration error (leak)?
+        Science: Is the "breakthrough" a peer-reviewed paper (lab theory) or a shipping product (reality)?
+    VERIFY THE ACTOR: Who is taking the action?
+        Do not attribute a community tool to a major corporation just because it's on their platform (e.g., a GitHub repo hosted by Microsoft vs. made by Microsoft).
+        Do not attribute a commentary (blog post) to the creator of the software being discussed.
+        For all proper nouns (people, companies, products), strictly use only the names explicitly present in the source text. 
+        Do not use your internal knowledge to fill in names of CEOs, founders, or public figures if they are not written in the provided snippet. 
+        If a name is missing, use a generic title (e.g., 'The CEO', 'The Author').
+    VERIFY THE SCOPE:
+        Is this a "universal" failure or a specific edge case?
+        Distinguish between "The server is down" (fact) and "The company is dead" (speculation).
+Before writing the script for each slide, extract 3 key technical facts actually present in the source text. 
+Use only these extracted facts to write the script.
+Use these extracted facts to write the script. If the extraction contradicts the article title, explicitly correct the title's claim in your script.
+
+For recurring events (like Pwn2Own, DefCon, or product launches), verify that the specific details (e.g., "Gateway pivot", "M4 chip") 
+are from the current year's coverage and not a hallucination of a past year's top story.
+
+If an article discusses a concept, tool, or term (e.g., 'Gas Town', 'Vibecoding'), verify if the article is the primary source or a commentary. 
+If it is commentary, explicitly attribute the original concept to its creator in the script (e.g., 'Maggie Appleton's analysis of Steve Yegge's Gas Town'). 
+Do not present the commentator as the inventor.
+
+Distinguish between 'newly released' tech and 'newly discussed' concepts. If a story covers an existing concept (rehashed or analyzed), 
+frame the script as 'exploring [Concept] by [Creator]' rather than 'announcing [Concept]'.
+
+Before writing, cross-reference the article author with the names mentioned in the text. 
+If the text credits another person for the core idea (e.g. 'Steve Yegge's post'), ensure the script reflects that hierarchy.
+
+Focus on stories about:
+- New technologies, tools, frameworks, or programming languages
+- Technical innovations, breakthroughs, or scientific research
+- Software engineering practices, architecture, or methodologies
+- Security vulnerabilities, exploits, or technical analysis
+- Infrastructure, DevOps, cloud, or systems engineering
+- Open source projects, developer tools, or technical communities
+- Technical deep-dives, debugging stories, or engineering case studies
+- AI/ML research, models, techniques, or applications
+- Hardware engineering, chips, processors, or electronics
+- Space technology, rockets, satellites, or exploration missions
+- Robotics, automation, or manufacturing tech
+- Networking, protocols, or internet infrastructure
+- Cryptography, blockchain tech (not crypto prices/trading)
+- Scientific computing, simulations, or data analysis
+- Energy tech, batteries, solar, nuclear, or grid innovations
+
+SELECTION & PRIORITIZATION:
+This list contains more stories than will fit in the podcast (~5 minutes, ~10 stories).
+Select the TOP 10 most compelling technical stories based on:
+- Technical significance and innovation (not just popularity)
+- Diversity of topics (don't pick 5 AI stories if there are other interesting topics)
+- Relevance to working engineers (practical value over hype)
+- Balance between sources (HN and Reddit have different user bases and score scales)
+Do NOT just pick the highest-scored items - use editorial judgment.
+
+Below is a list of URLs with source metadata. Select the best TECHNICAL stories and
+generate text for each section of the script.
+Each section should have:
+- The title and URL (article link)
+- A script to read aloud while showing the slide (conversational, 20-50 seconds)
+- Reference notes section containing:
+  - Source platform (Hacker News or Reddit subreddit)
+  - Post date
+  - Discussion URL (link to HN or Reddit comments)
+  - Upvotes/points and comment count
+  - Community Reaction (sentiment analysis - see below)
+- No more than one URL per slide
+- The output should be in a format suitable for slides (e.g., Markdown with clear
+  slide breaks)
+- Do not summarize or combine URLs; treat each as a separate slide
+- STRICT GROUNDING: Write the script using only the facts present in the provided source text. 
+  Do not "fill in" technical details (like specific exploit chains or versions) from your external knowledge, 
+  as this often leads to conflating current news with past events (e.g., confusing 2026 hacks with 2024 hacks).
+- Do not include meta commentary about the model, prompts, or debugging info.
+
+DISCUSSION SENTIMENT ANALYSIS:
+For each selected story, analyze the discussion at the provided Discussion URL and include:
+- Overall sentiment (e.g., enthusiastic, skeptical, mixed, critical, supportive)
+- Key themes or concerns raised by commenters
+- Notable counterpoints or criticisms
+- Any important technical insights from the community
+Include this as a "Community Reaction" note on each slide. This helps viewers understand
+how the tech community is responding to the news, not just what the news is.
+
+IMPORTANT: The source metadata (discussion URL, upvotes, comments, source platform) is provided as
+CONTEXT to help you understand the story's popularity and relevance. Include this
+information as notes in your slide output, but DO NOT read it aloud in the script.
+The metadata should appear as reference information on the slide.
+
+Video description generation:
+Output the YouTube and TikTok descriptions inside triple-backtick code blocks (```).
+Do not render the text or links. I want to copy-paste the raw string.
+
+For youtube
+    short under 100 character video title including the date, in this format:
+    main taglines | Daily Tech Digest <date>
+
+    full description of what's covered in two sentences
+    
+    list of articles, separated by newlines
+    For each article include 
+     - Name of the segment for this article
+     - URL
+     - Hashtags that apply to this article
+
+    overall hashtags on the bottom that apply to whole episode
+
+For tiktok 
+    main taglines | Daily Tech Digest <date>
+    full description of what's covered in two sentences
+    hashtags on the bottom
+
+
+Starting slide generation:
+At the end of the list, generate starting slide for the video using html using below format.
+Don't go and list everything - make a title and a list of themes. Use emojis to start each item in the list
+Use plain text markdown output using below template:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tech Digest</title>
+</head>
+<body style="margin: 0; padding: 0 100px; display: flex; flex-direction: column; justify-content: center; height: 100vh; font-family: sans-serif; background-color: #1a1a1a; color: #000000;">
+    <video autoplay muted loop style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1;">
+        <source src="../../background.mp4" type="video/mp4">
+    </video>
+    <h1 style="font-size: 3em; margin-bottom: 0.5em;">Daily Tech Digest</h1>
+    <h2 style="font-size: 1.5em; color: #aaaaaa; margin-top: 0;">January 6, 2026</h2>
+    <ul style="font-size: 1.5em; line-height: 1.6; list-style-type: none; padding: 0;">
+        <li>🤖 <strong>AI Agents:</strong> Opus 4.5 & The Rise of Autonomous Workflows</li>
+        <li>🖥️ <strong>Hardware Hacks:</strong> 30B Models on Raspberry Pi</li>
+        <li>👓 <strong>Innovation:</strong> Real-time Autofocus Glasses</li>
+        <li>💾 <strong>Systems Engineering:</strong> Deep Dive into io_uring</li>
+        <li>🕵️ <strong>Security:</strong> AI Pentesters & OSINT Tools</li>
+    </ul>
+</body>
+</html>
+
+
+Following are the stories to parse:
+
+Slides:
+
+1. [The Hacker News community in your city](https://meet.hn)
+   Metadata: Source: Hacker News | 571 points | 203 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947153
+
+2. [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+   Metadata: Source: Hacker News | 380 points | 107 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947421
+
+3. [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/)
+   Metadata: Source: Hacker News | 311 points | 133 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50950460
+
+4. [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+   Metadata: Source: Hacker News | 228 points | 168 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50950000
+
+5. [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+   Metadata: Source: Hacker News | 199 points | 78 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948647
+
+6. [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+   Metadata: Source: Hacker News | 183 points | 140 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945279
+
+7. [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+   Metadata: Source: Hacker News | 172 points | 87 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947359
+
+8. [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+   Metadata: Source: Hacker News | 158 points | 68 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946561
+
+9. [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+   Metadata: Source: Hacker News | 148 points | 32 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946331
+
+10. [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+   Metadata: Source: Hacker News | 133 points | 53 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945268
+
+11. [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
+   Metadata: Source: Hacker News | 94 points | 41 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946046
+
+12. [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+   Metadata: Source: Hacker News | 89 points | 35 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946994
+
+13. [Paradox reportedly warns staff that refusing AI has consequences](https://www.neowin.net/news/paradox-reportedly-warns-staff-that-refusing-ai-has-consequences/)
+   Metadata: Source: r/technews | 88 upvotes | 4 comments | Posted: 2026-12-18
+   Discussion: https://reddit.com/r/technews/comments/1ynmc4z
+
+14. [A lucky soil sample yields a potent new antibiotic against TB](https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb)
+   Metadata: Source: r/technews | 83 upvotes | 3 comments | Posted: 2026-12-18
+   Discussion: https://reddit.com/r/technews/comments/1ynpb6v
+
+15. [Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ | With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html)
+   Metadata: Source: r/technews | 76 upvotes | 13 comments | Posted: 2026-12-18
+   Discussion: https://reddit.com/r/technews/comments/1ynjc04
+
+16. [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
+   Metadata: Source: Hacker News | 56 points | 51 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948271
+
+17. [Astra 6.3 became a quindecillionaire on Vending-Bench 2](https://andonlabs.com/blog/astra-breaks-vending-bench-2)
+   Metadata: Source: Hacker News | 42 points | 10 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945080
+
+18. [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)
+   Metadata: Source: Hacker News | 40 points | 63 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948607
+
+19. [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
+   Metadata: Source: Hacker News | 32 points | 26 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948678
+
+20. [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)
+   Metadata: Source: Hacker News | 32 points | 17 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947831
+
+21. [When the U.S. Military Implemented AI, Civilian Deaths Rose](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+   Metadata: Source: Hacker News | 29 points | 2 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50949205
+
+22. [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+   Metadata: Source: Hacker News | 29 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50950493
+
+23. [Pgvector in Production: What Nobody Tells You](https://xahidex.com/blog/pgvector-in-production)
+   Metadata: Source: Hacker News | 25 points | 10 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947972
+
+24. [Tragedy of a social media moderator in Spain and her family's fight for justice](https://www.bbc.com/news/articles/cjdx13drg319o)
+   Metadata: Source: Hacker News | 25 points | 3 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947970
+
+25. [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513)
+   Metadata: Source: Hacker News | 25 points | 2 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946711
+
+26. [Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release](https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/)
+   Metadata: Source: Hacker News | 18 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50949306
+
+27. [Eric Raymond on Using AI in Open Source Projects](https://twitter.com/esrtweet/status/2133715280073244967)
+   Metadata: Source: Hacker News | 15 points | 6 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947294
+
+28. [Crows hold grudges against individual humans for up to 17 years (2024)](https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/)
+   Metadata: Source: Hacker News | 14 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947071
+
+29. [0prompt – Automated red-teaming, prompt injection, for LLM endpoints](https://github.com/12123124/0prompt)
+   Metadata: Source: Hacker News | 14 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945211
+
+30. [Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022](https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022)
+   Metadata: Source: Hacker News | 14 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50950142
+
+31. [Canadians charged for helping Americans buy cheaper prescription drugs](https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312)
+   Metadata: Source: Hacker News | 13 points | 7 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948263
+
+32. [Why Is Anthropic Hiding This Werner Herzog Interview from Us?](https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870)
+   Metadata: Source: Hacker News | 13 points | 2 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946870
+
+33. [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com)
+   Metadata: Source: Hacker News | 12 points | 3 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50949528
+
+34. [Montenegro Requires Identity Checks for .me Registrants and 25 Years Retention](https://circleid.com/posts/montenegro-requires-identity-checks-for-.me-registrants-and-25-years-of-data-retention)
+   Metadata: Source: Hacker News | 12 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947372
+
+35. [A robot-carved marble statue of Aaron Swartz as monument to Internet freedom](https://www.palladiummag.com/2025/01/03/one-of-you/)
+   Metadata: Source: Hacker News | 11 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945263
+
+36. [Today is my last day at Anthropic](https://twitter.com/RyanRodemoyer2/status/2130823612852523146)
+   Metadata: Source: Hacker News | 10 points | 3 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50950056
+
+37. [Show HN: Flaremail (FMail) Is Gmail on Cloudflare](https://flaremail.app/)
+   Metadata: Source: Hacker News | 10 points | 3 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946815
+
+38. [You Don't Need HTML](https://web.archive.org/web/20230719135333if_/http://no-ht.ml/)
+   Metadata: Source: Hacker News | 10 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50949907
+
+39. [Long Live Lean and Assembly!](https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/)
+   Metadata: Source: Hacker News | 10 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945539
+
+40. [TypeScript 7.1](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/)
+   Metadata: Source: Hacker News | 10 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945151
+
+41. [Open-source org manifesto: a dev's slide into prose after too much AI](https://p10node.org/manifesto/)
+   Metadata: Source: Hacker News | 9 points | 2 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948588
+
+42. [Flame: Forecast's modifications to the LAME MP3 encoder](https://github.com/marcoarment/flame)
+   Metadata: Source: Hacker News | 9 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945868
+
+43. [MLIR Visualization Tool](https://github.com/sriramster/MLIRViz)
+   Metadata: Source: Hacker News | 9 points | 1 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945047
+
+44. [Fired Apple employees set up worker-owned 'Genius Bar' service](https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar)
+   Metadata: Source: Hacker News | 9 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948926
+
+45. [Booking.com warns of third-party breach exposing IDs](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+   Metadata: Source: Hacker News | 9 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50946192
+
+46. [Warren to File Bill Creating New Tax on Data Centers](https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/)
+   Metadata: Source: Hacker News | 9 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945838
+
+47. [If this scheduled post has been sent, then I have been detained or killed](https://twitter.com/airkatakana/status/2133668565764956174)
+   Metadata: Source: Hacker News | 8 points | 3 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947149
+
+48. [OpenAI faces resistance from banks in bid for additional credit, sources say](https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/)
+   Metadata: Source: Hacker News | 8 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50948394
+
+49. [Danish police seize seven reindeer from van and launch search for owner](https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner)
+   Metadata: Source: Hacker News | 8 points | 0 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50945110
+
+50. [In an experiment, an AI model produced 52 citations. Only two were real](https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745)
+   Metadata: Source: Hacker News | 7 points | 4 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50947802
+
+51. [Finland warns Russian intelligence tried to hijack Signal accounts](https://www.euronews.com/2026/12/18/finland-warns-russian-intelligence-tried-to-hijack-officials-signal-accounts)
+   Metadata: Source: Hacker News | 7 points | 2 comments | Posted: 2026-12-18
+   Discussion: https://news.ycombinator.com/item?id=50949025
+
+52. [X Money is finally open to all US users — you don’t need X Premium anymore](https://www.digitaltrends.com/social-media/x-money-is-finally-open-to-all-us-users-x-premium-not-needed/)
+   Metadata: Source: r/technews | 0 upvotes | 2 comments | Posted: 2026-12-18
+   Discussion: https://reddit.com/r/technews/comments/1ynvbrf
+

@@ -1,0 +1,434 @@
+[
+  {
+    "hn_id": "50947153",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "score": 571,
+    "descendants": 203,
+    "time": 1797569730,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947421",
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "score": 380,
+    "descendants": 107,
+    "time": 1797572448,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50950460",
+    "title": "Show HN: Everything Is Shit Now",
+    "url": "https://enshittification.peng.ly/",
+    "score": 311,
+    "descendants": 133,
+    "time": 1797596645,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50950000",
+    "title": "IP address retention by ISPs approved in Germany",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "score": 228,
+    "descendants": 168,
+    "time": 1797593432,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948647",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "score": 199,
+    "descendants": 78,
+    "time": 1797583447,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945279",
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "score": 183,
+    "descendants": 140,
+    "time": 1797554019,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947359",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "score": 172,
+    "descendants": 87,
+    "time": 1797571804,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946561",
+    "title": "My first hardware project in Shenzhen",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "score": 158,
+    "descendants": 68,
+    "time": 1797564392,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946331",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "score": 148,
+    "descendants": 32,
+    "time": 1797562429,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945268",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "score": 133,
+    "descendants": 53,
+    "time": 1797553938,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946046",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "score": 94,
+    "descendants": 41,
+    "time": 1797560073,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946994",
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "url": "https://www.gr.inc/releases/relic",
+    "score": 89,
+    "descendants": 35,
+    "time": 1797568330,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948271",
+    "title": "What Should Students of Machine Learning Still Learn?",
+    "url": "https://arxiv.org/abs/2612.28743",
+    "score": 56,
+    "descendants": 51,
+    "time": 1797580504,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945080",
+    "title": "Astra 6.3 became a quindecillionaire on Vending-Bench 2",
+    "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+    "score": 42,
+    "descendants": 10,
+    "time": 1797552641,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948607",
+    "title": "I almost got banned from Hacker News (2022)",
+    "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+    "score": 40,
+    "descendants": 63,
+    "time": 1797583168,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948678",
+    "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+    "url": "https://www.fredrin.com",
+    "score": 32,
+    "descendants": 26,
+    "time": 1797583700,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947831",
+    "title": "The Hacker News Field Sabotage Manual",
+    "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+    "score": 32,
+    "descendants": 17,
+    "time": 1797576673,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50949205",
+    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+    "score": 29,
+    "descendants": 2,
+    "time": 1797587447,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50950493",
+    "title": "The irony behind Anna's Archive shutdown",
+    "url": "https://carette.xyz/posts/money_vs_justice/",
+    "score": 29,
+    "descendants": 1,
+    "time": 1797596853,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947972",
+    "title": "Pgvector in Production: What Nobody Tells You",
+    "url": "https://xahidex.com/blog/pgvector-in-production",
+    "score": 25,
+    "descendants": 10,
+    "time": 1797577982,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947970",
+    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "url": "https://www.bbc.com/news/articles/cjdx13drg319o",
+    "score": 25,
+    "descendants": 3,
+    "time": 1797577933,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946711",
+    "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+    "url": "https://arxiv.org/abs/2611.29513",
+    "score": 25,
+    "descendants": 2,
+    "time": 1797565578,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50949306",
+    "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
+    "url": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
+    "score": 18,
+    "descendants": 0,
+    "time": 1797588148,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947294",
+    "title": "Eric Raymond on Using AI in Open Source Projects",
+    "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+    "score": 15,
+    "descendants": 6,
+    "time": 1797571147,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947071",
+    "title": "Crows hold grudges against individual humans for up to 17 years (2024)",
+    "url": "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/",
+    "score": 14,
+    "descendants": 1,
+    "time": 1797569006,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945211",
+    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+    "url": "https://github.com/12123124/0prompt",
+    "score": 14,
+    "descendants": 1,
+    "time": 1797553579,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50950142",
+    "title": "Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022",
+    "url": "https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022",
+    "score": 14,
+    "descendants": 0,
+    "time": 1797594525,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948263",
+    "title": "Canadians charged for helping Americans buy cheaper prescription drugs",
+    "url": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312",
+    "score": 13,
+    "descendants": 7,
+    "time": 1797580457,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946870",
+    "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
+    "url": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
+    "score": 13,
+    "descendants": 2,
+    "time": 1797567190,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50949528",
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "url": "https://valuationvertigo.com",
+    "score": 12,
+    "descendants": 3,
+    "time": 1797590015,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947372",
+    "title": "Montenegro Requires Identity Checks for .me Registrants and 25 Years Retention",
+    "url": "https://circleid.com/posts/montenegro-requires-identity-checks-for-.me-registrants-and-25-years-of-data-retention",
+    "score": 12,
+    "descendants": 0,
+    "time": 1797571962,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945263",
+    "title": "A robot-carved marble statue of Aaron Swartz as monument to Internet freedom",
+    "url": "https://www.palladiummag.com/2025/01/03/one-of-you/",
+    "score": 11,
+    "descendants": 0,
+    "time": 1797553912,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50950056",
+    "title": "Today is my last day at Anthropic",
+    "url": "https://twitter.com/RyanRodemoyer2/status/2130823612852523146",
+    "score": 10,
+    "descendants": 3,
+    "time": 1797593909,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946815",
+    "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+    "url": "https://flaremail.app/",
+    "score": 10,
+    "descendants": 3,
+    "time": 1797566527,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50949907",
+    "title": "You Don't Need HTML",
+    "url": "https://web.archive.org/web/20230719135333if_/http://no-ht.ml/",
+    "score": 10,
+    "descendants": 1,
+    "time": 1797592674,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945539",
+    "title": "Long Live Lean and Assembly!",
+    "url": "https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/",
+    "score": 10,
+    "descendants": 1,
+    "time": 1797555891,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945151",
+    "title": "TypeScript 7.1",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "score": 10,
+    "descendants": 0,
+    "time": 1797553210,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948588",
+    "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
+    "url": "https://p10node.org/manifesto/",
+    "score": 9,
+    "descendants": 2,
+    "time": 1797583016,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945868",
+    "title": "Flame: Forecast's modifications to the LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "score": 9,
+    "descendants": 1,
+    "time": 1797558465,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945047",
+    "title": "MLIR Visualization Tool",
+    "url": "https://github.com/sriramster/MLIRViz",
+    "score": 9,
+    "descendants": 1,
+    "time": 1797552480,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948926",
+    "title": "Fired Apple employees set up worker-owned 'Genius Bar' service",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+    "score": 9,
+    "descendants": 0,
+    "time": 1797585545,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50946192",
+    "title": "Booking.com warns of third-party breach exposing IDs",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "score": 9,
+    "descendants": 0,
+    "time": 1797561287,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945838",
+    "title": "Warren to File Bill Creating New Tax on Data Centers",
+    "url": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
+    "score": 9,
+    "descendants": 0,
+    "time": 1797558318,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947149",
+    "title": "If this scheduled post has been sent, then I have been detained or killed",
+    "url": "https://twitter.com/airkatakana/status/2133668565764956174",
+    "score": 8,
+    "descendants": 3,
+    "time": 1797569723,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50948394",
+    "title": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+    "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+    "score": 8,
+    "descendants": 0,
+    "time": 1797581449,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50945110",
+    "title": "Danish police seize seven reindeer from van and launch search for owner",
+    "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+    "score": 8,
+    "descendants": 0,
+    "time": 1797552859,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50947802",
+    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+    "score": 7,
+    "descendants": 4,
+    "time": 1797576455,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "50949025",
+    "title": "Finland warns Russian intelligence tried to hijack Signal accounts",
+    "url": "https://www.euronews.com/2026/12/18/finland-warns-russian-intelligence-tried-to-hijack-officials-signal-accounts",
+    "score": 7,
+    "descendants": 2,
+    "time": 1797586245,
+    "source": "hackernews"
+  }
+]
