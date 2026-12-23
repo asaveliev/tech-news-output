@@ -1,0 +1,398 @@
+[
+  {
+    "hn_id": "51017091",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "score": 823,
+    "descendants": 189,
+    "time": 1797990163,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019176",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "score": 288,
+    "descendants": 90,
+    "time": 1798007254,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018472",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "score": 281,
+    "descendants": 29,
+    "time": 1798001061,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017768",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "score": 262,
+    "descendants": 154,
+    "time": 1797994749,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019482",
+    "title": "Baldur's Gate II",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "score": 195,
+    "descendants": 84,
+    "time": 1798009824,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019266",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "score": 166,
+    "descendants": 135,
+    "time": 1798008037,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022690",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "score": 157,
+    "descendants": 55,
+    "time": 1798031914,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016173",
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "score": 154,
+    "descendants": 11,
+    "time": 1797984486,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018766",
+    "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+    "score": 136,
+    "descendants": 84,
+    "time": 1798004036,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019777",
+    "title": "Microsoft's 1.4B Buildings",
+    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "score": 132,
+    "descendants": 24,
+    "time": 1798011841,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019417",
+    "title": "Using GitHub from IPv6-only hosts",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "score": 120,
+    "descendants": 54,
+    "time": 1798009320,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016887",
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "score": 111,
+    "descendants": 54,
+    "time": 1797988596,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51020661",
+    "title": "The PhD System in Mathematics",
+    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+    "score": 101,
+    "descendants": 50,
+    "time": 1798018607,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018319",
+    "title": "WLBR is born: help us fund GIMP",
+    "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+    "score": 91,
+    "descendants": 56,
+    "time": 1797999628,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016158",
+    "title": "I love you, William Morris",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "score": 91,
+    "descendants": 9,
+    "time": 1797984412,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019239",
+    "title": "Targeted model compression leads to compute multipliers",
+    "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+    "score": 89,
+    "descendants": 19,
+    "time": 1798007788,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022703",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "score": 87,
+    "descendants": 25,
+    "time": 1798031960,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022760",
+    "title": "The Great AI Freakout Is Coming",
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+    "score": 77,
+    "descendants": 89,
+    "time": 1798032282,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016339",
+    "title": "letting go of an identity",
+    "url": "https://jaronpate.com/writing/2026/letting-go",
+    "score": 76,
+    "descendants": 94,
+    "time": 1797985329,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016262",
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+    "score": 72,
+    "descendants": 44,
+    "time": 1797984992,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019090",
+    "title": "Happy Birthday, London Underground",
+    "url": "https://plus.maths.org/happy-birthday-london-underground",
+    "score": 66,
+    "descendants": 45,
+    "time": 1798006459,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016151",
+    "title": "We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons",
+    "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+    "score": 62,
+    "descendants": 2,
+    "time": 1797984367,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018481",
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "score": 61,
+    "descendants": 9,
+    "time": 1798001176,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51016989",
+    "title": "2027 will be a pivotal year for Rust",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+    "score": 53,
+    "descendants": 34,
+    "time": 1797989336,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51020168",
+    "title": "Show HN: Rarewords – How rare is your voacbulary?",
+    "url": "https://pzlgames.com/games/rarewords/",
+    "score": 51,
+    "descendants": 47,
+    "time": 1798014857,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51021098",
+    "title": "How the Clipboard Works (2022)",
+    "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+    "score": 48,
+    "descendants": 7,
+    "time": 1798022061,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 47,
+    "descendants": 12,
+    "time": 1798033404,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51021197",
+    "title": "Are We Starting to Talk Like Chatbots?",
+    "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+    "score": 46,
+    "descendants": 55,
+    "time": 1798022768,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018567",
+    "title": "JP Morgan AI Tracker report [pdf]",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "score": 41,
+    "descendants": 10,
+    "time": 1798002197,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017910",
+    "title": "DDR6 RAM shrinks by 44% while delivering 4 times more bandwidth than DDR5",
+    "url": "https://www.tomshardware.com/pc-components/ram/ddr6-ram-shrinks-by-44-percent-while-delivering-4x-ddr5s-baseline-bandwidth-jedec-previews-12-8-gt-s-modules-with-up-to-1-terabyte-of-capacity-per-slot",
+    "score": 39,
+    "descendants": 5,
+    "time": 1797995895,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51021662",
+    "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+    "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+    "score": 35,
+    "descendants": 45,
+    "time": 1798026065,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019509",
+    "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+    "url": "https://github.com/otthe/elda",
+    "score": 35,
+    "descendants": 16,
+    "time": 1798009993,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017772",
+    "title": "\"Anthropic has officially started worshiping Claude\"",
+    "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+    "score": 34,
+    "descendants": 11,
+    "time": 1797994772,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022194",
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "score": 34,
+    "descendants": 2,
+    "time": 1798029231,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022222",
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "score": 32,
+    "descendants": 8,
+    "time": 1798029407,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017908",
+    "title": "US court finds FBI violated domestic surveillance rules",
+    "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
+    "score": 31,
+    "descendants": 1,
+    "time": 1797995864,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51019267",
+    "title": "Update: Google took down the blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "score": 30,
+    "descendants": 4,
+    "time": 1798008041,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017713",
+    "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+    "url": "https://github.com/plattegruber/kitbash-ui",
+    "score": 29,
+    "descendants": 4,
+    "time": 1797994350,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022452",
+    "title": "Making sense of Anthropic's crypto dump",
+    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+    "score": 29,
+    "descendants": 3,
+    "time": 1798030694,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51021826",
+    "title": "Show HN: Cubicles",
+    "url": "https://karimmaassen.com/cubicles/",
+    "score": 28,
+    "descendants": 16,
+    "time": 1798027113,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51022230",
+    "title": "Chopstick-RL: open RL environment for Starship booster recovery",
+    "url": "https://github.com/darshi1337/chopstick-rl",
+    "score": 28,
+    "descendants": 1,
+    "time": 1798029447,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51018215",
+    "title": "Can decoding dog DNA explain how genes influence personality?",
+    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+    "score": 27,
+    "descendants": 15,
+    "time": 1797998697,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017018",
+    "title": "US judge blocks New York City delivery driver protection law in Amazon, Uber win",
+    "url": "https://www.reuters.com/legal/government/us-judge-blocks-new-york-city-delivery-driver-protection-law-win-amazon-uber-2026-12-22/",
+    "score": 27,
+    "descendants": 0,
+    "time": 1797989586,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51017524",
+    "title": "Anthropic wants a two tier society",
+    "url": "https://twitter.com/petrroyce/status/2135263500184281541",
+    "score": 26,
+    "descendants": 2,
+    "time": 1797993065,
+    "source": "hackernews"
+  }
+]
