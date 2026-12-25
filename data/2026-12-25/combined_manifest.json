@@ -1,0 +1,418 @@
+[
+  {
+    "hn_id": "51046440",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "score": 1058,
+    "descendants": 332,
+    "time": 1798176878,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048515",
+    "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+    "url": "https://yle.fi/a/74-20264001",
+    "score": 291,
+    "descendants": 352,
+    "time": 1798199044,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048937",
+    "title": "Opus disagreed with my decisions changed my project and lied about it",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "score": 250,
+    "descendants": 84,
+    "time": 1798202718,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51045612",
+    "title": "What's New in Ruby 4.1",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "score": 228,
+    "descendants": 83,
+    "time": 1798167534,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51045551",
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "score": 155,
+    "descendants": 62,
+    "time": 1798166967,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51045657",
+    "title": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "score": 149,
+    "descendants": 105,
+    "time": 1798167917,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51049398",
+    "title": "The Grug Brained Developer",
+    "url": "https://grugbrain.dev/",
+    "score": 137,
+    "descendants": 40,
+    "time": 1798205744,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046210",
+    "title": "Windows 3.1 source code from OS/2 leaked",
+    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "score": 131,
+    "descendants": 36,
+    "time": 1798173814,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51044928",
+    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "score": 99,
+    "descendants": 23,
+    "time": 1798160696,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51049178",
+    "title": "Ruby 4.1.0 Released",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "score": 98,
+    "descendants": 18,
+    "time": 1798204221,
+    "source": "hackernews"
+  },
+  {
+    "title": "830,000 Fidelity customers’ details at risk after cyberattack",
+    "url": "https://www.telegraph.co.uk/money/consumer-affairs/830k-customer-account-details-at-risk-fidelity-cyberattack",
+    "reddit_id": "1yt588g",
+    "score": 90,
+    "num_comments": 2,
+    "date": "2026-12-25T07:04:49",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "51046539",
+    "title": "Evenlab, a new color space",
+    "url": "https://meetevenlab.vercel.app/",
+    "score": 86,
+    "descendants": 25,
+    "time": 1798178070,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048325",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "score": 76,
+    "descendants": 24,
+    "time": 1798197132,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046821",
+    "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "url": "https://regolith-desktop.com/",
+    "score": 62,
+    "descendants": 42,
+    "time": 1798181052,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048456",
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "url": "https://pixelart.studio/",
+    "score": 48,
+    "descendants": 35,
+    "time": 1798198471,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046312",
+    "title": "Omarchy on Your Phone",
+    "url": "https://omamobile.org/",
+    "score": 28,
+    "descendants": 8,
+    "time": 1798175126,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51044905",
+    "title": "DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds",
+    "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+    "score": 27,
+    "descendants": 1,
+    "time": 1798160534,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047027",
+    "title": "LLMs love explaining my own work to me",
+    "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+    "score": 25,
+    "descendants": 10,
+    "time": 1798183153,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51045685",
+    "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+    "url": "https://github.com/Ionavel/WPSplinter-askey",
+    "score": 25,
+    "descendants": 1,
+    "time": 1798168164,
+    "source": "hackernews"
+  },
+  {
+    "title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic? | New Scientist",
+    "url": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/",
+    "reddit_id": "1yt3low",
+    "score": 25,
+    "num_comments": 5,
+    "date": "2026-12-25T05:16:36",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "51048870",
+    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+    "score": 23,
+    "descendants": 0,
+    "time": 1798202162,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047450",
+    "title": "You Are in a Simulation",
+    "url": "https://simulation.segfaulte.com/",
+    "score": 21,
+    "descendants": 12,
+    "time": 1798187629,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048822",
+    "title": "How Perplexity made sessions faster",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "score": 15,
+    "descendants": 2,
+    "time": 1798201848,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048500",
+    "title": "Oil prices to fall in 2027 as Middle East exports return",
+    "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294",
+    "score": 14,
+    "descendants": 2,
+    "time": 1798198925,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51049676",
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "url": "https://github.com/cl3m/swift-native",
+    "score": 11,
+    "descendants": 4,
+    "time": 1798207349,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51045715",
+    "title": "Apocalypse Warning System",
+    "url": "https://apocalypse.watch/",
+    "score": 10,
+    "descendants": 6,
+    "time": 1798168432,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046703",
+    "title": "Masayoshi Son's $500B Ohio Data Center Bet Tested by SB Energy IPO Pause",
+    "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+    "score": 10,
+    "descendants": 2,
+    "time": 1798179820,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048483",
+    "title": "Trying Nuance Audio's Glasses",
+    "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+    "score": 10,
+    "descendants": 0,
+    "time": 1798198760,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047225",
+    "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "score": 9,
+    "descendants": 2,
+    "time": 1798185297,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046184",
+    "title": "A proposal for a new KDE design system",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "score": 9,
+    "descendants": 2,
+    "time": 1798173501,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046974",
+    "title": "Lens flares silently disables Tesla's autopilot",
+    "url": "https://twitter.com/jfiamor/status/2136358001737130310",
+    "score": 9,
+    "descendants": 0,
+    "time": 1798182508,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046963",
+    "title": "Everyone Wants a Reddit Alternative",
+    "url": "https://deadparrotbbs.com/everyone-wants-a-reddit-alternative-nobody-has-built-one/",
+    "score": 8,
+    "descendants": 5,
+    "time": 1798182443,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047490",
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "score": 8,
+    "descendants": 0,
+    "time": 1798188140,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047039",
+    "title": "Open Source, by Invitation",
+    "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+    "score": 8,
+    "descendants": 0,
+    "time": 1798183293,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046351",
+    "title": "An Overview of the Recent Super Mario Bros TAS Improvement Situation",
+    "url": "https://www.reddit.com/r/speedrun/comments/1ysescd/an_overview_of_the_recent_super_mario_bros_tas/",
+    "score": 8,
+    "descendants": 0,
+    "time": 1798175597,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046260",
+    "title": "Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "score": 8,
+    "descendants": 0,
+    "time": 1798174442,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51048055",
+    "title": "AI weddings and a daughter: A human-designed problem, not machine consciousness",
+    "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+    "score": 7,
+    "descendants": 1,
+    "time": 1798194531,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047553",
+    "title": "The 26 Coolest Scientific Achievements of 2026",
+    "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+    "score": 7,
+    "descendants": 0,
+    "time": 1798188871,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046952",
+    "title": "The Internet Used to Have Places",
+    "url": "https://deadparrotbbs.com/the-internet-used-to-have-places/",
+    "score": 7,
+    "descendants": 0,
+    "time": 1798182262,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51044626",
+    "title": "World Model Trains a Humanoid Robot on 1 GPU (SuperMimic Explained)",
+    "url": "https://www.youtube.com/watch?v=PYSHcBntD84",
+    "score": 7,
+    "descendants": 0,
+    "time": 1798158331,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51044461",
+    "title": "Palantir founder Joe Lonsdale says company was founded to fight Islam",
+    "url": "https://twitter.com/Tracking_Power/status/2134578872318357782",
+    "score": 7,
+    "descendants": 0,
+    "time": 1798157150,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046128",
+    "title": "Latin America Is Running Out of Workers to Feed the World",
+    "url": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade",
+    "score": 6,
+    "descendants": 4,
+    "time": 1798172844,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51046862",
+    "title": "Show HN: Scat, Forever",
+    "url": "https://scat.greg.technology/",
+    "score": 6,
+    "descendants": 3,
+    "time": 1798181412,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047086",
+    "title": "Loyal 6GB (ternary quant of 54GB Qwen 3.8-27B) running on Apple Watch",
+    "url": "https://www.instagram.com/p/DhBU6kADYm9/",
+    "score": 6,
+    "descendants": 2,
+    "time": 1798183792,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51044922",
+    "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
+    "url": "https://github.com/JayadityaVetsa/PatchProof",
+    "score": 6,
+    "descendants": 2,
+    "time": 1798160634,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51047800",
+    "title": "Bank of Baroda faces alleged 5TB data leak",
+    "url": "https://www.indiatoday.in/technology/news/story/after-rs-92-crore-bank-of-maharashtra-hack-bank-of-baroda-faces-alleged-5tb-data-leak-3068590-2026-12-25",
+    "score": 6,
+    "descendants": 1,
+    "time": 1798191390,
+    "source": "hackernews"
+  }
+]
