@@ -1,0 +1,455 @@
+[
+  {
+    "hn_id": "51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "score": 954,
+    "descendants": 674,
+    "time": 1798507133,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097527",
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "score": 557,
+    "descendants": 186,
+    "time": 1798507804,
+    "source": "hackernews"
+  },
+  {
+    "title": "Claude Android and iOS apps were collecting data too, Anthropic admits",
+    "url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
+    "reddit_id": "1yw50vf",
+    "score": 420,
+    "num_comments": 23,
+    "date": "2026-12-29T03:10:51",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "51104011",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 418,
+    "descendants": 239,
+    "time": 1798553795,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098769",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "score": 414,
+    "descendants": 208,
+    "time": 1798517601,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "score": 404,
+    "descendants": 225,
+    "time": 1798544266,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "score": 341,
+    "descendants": 126,
+    "time": 1798542773,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097400",
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane",
+    "score": 299,
+    "descendants": 115,
+    "time": 1798506830,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101836",
+    "title": "Those times the US military tried to shoot down the planet Venus",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "score": 178,
+    "descendants": 44,
+    "time": 1798541659,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098599",
+    "title": "Gratitude in the Time of Private Equity",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "score": 167,
+    "descendants": 71,
+    "time": 1798516088,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51099528",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "score": 148,
+    "descendants": 77,
+    "time": 1798523267,
+    "source": "hackernews"
+  },
+  {
+    "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+    "reddit_id": "1yw79is",
+    "score": 143,
+    "num_comments": 19,
+    "date": "2026-12-29T05:04:29",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "51099356",
+    "title": "rm -rf /usr (2011)",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "score": 136,
+    "descendants": 66,
+    "time": 1798522092,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51096845",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "score": 120,
+    "descendants": 20,
+    "time": 1798503526,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51102377",
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "url": "https://github.com/constantterm/gln",
+    "score": 110,
+    "descendants": 68,
+    "time": 1798545502,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51104148",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "score": 104,
+    "descendants": 36,
+    "time": 1798554414,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51103319",
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "url": "https://github.com/constantterm/gln/tree/main",
+    "score": 103,
+    "descendants": 11,
+    "time": 1798550549,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097384",
+    "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+    "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+    "score": 99,
+    "descendants": 57,
+    "time": 1798506728,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097345",
+    "title": "Springer Nature websites offline for days after cyberattack",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "score": 94,
+    "descendants": 45,
+    "time": 1798506350,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101800",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "score": 82,
+    "descendants": 7,
+    "time": 1798541394,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098063",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "score": 74,
+    "descendants": 23,
+    "time": 1798511660,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098444",
+    "title": "A rare look inside the shuttered San Francisco Centre mall",
+    "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+    "score": 72,
+    "descendants": 57,
+    "time": 1798514912,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51099141",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "score": 69,
+    "descendants": 1,
+    "time": 1798520600,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51099304",
+    "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "url": "https://github.com/JacksonDam/32Silicon",
+    "score": 68,
+    "descendants": 23,
+    "time": 1798521690,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101734",
+    "title": "UK jobs being 'devoured' by AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "score": 61,
+    "descendants": 96,
+    "time": 1798540876,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51099175",
+    "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
+    "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
+    "score": 60,
+    "descendants": 52,
+    "time": 1798520853,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51100778",
+    "title": "LinkedIn is increasingly being used as a dating site",
+    "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+    "score": 57,
+    "descendants": 57,
+    "time": 1798532890,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51104266",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "score": 45,
+    "descendants": 19,
+    "time": 1798554896,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101638",
+    "title": "Weight-loss drugs could slow ageing process, say scientists",
+    "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "score": 44,
+    "descendants": 47,
+    "time": 1798540113,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51102346",
+    "title": "Terry A. Davis",
+    "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+    "score": 31,
+    "descendants": 6,
+    "time": 1798545376,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51100913",
+    "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+    "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+    "score": 26,
+    "descendants": 2,
+    "time": 1798534179,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098591",
+    "title": "Texas Asks Israel to Buy Its Bonds Back",
+    "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
+    "score": 24,
+    "descendants": 7,
+    "time": 1798516029,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51096689",
+    "title": "It is no longer possible to play 4K Ultra HD Blu-ray discs on a PC",
+    "url": "https://twitter.com/UltraHDBluray/status/2137667244918227144",
+    "score": 22,
+    "descendants": 7,
+    "time": 1798502631,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51104927",
+    "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "score": 20,
+    "descendants": 10,
+    "time": 1798557613,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097683",
+    "title": "N America's First Project Submission Vibe Coders Association- Ship now!!!",
+    "url": "https://vcac-app.vercel.app/login",
+    "score": 20,
+    "descendants": 1,
+    "time": 1798508967,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098489",
+    "title": "What We Do for a Living",
+    "url": "https://blog.andrewyang.com/p/what-we-do-for-a-living",
+    "score": 18,
+    "descendants": 4,
+    "time": 1798515258,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51100183",
+    "title": "Addy Osmani on X: \"I want to say that we're sorry.\"",
+    "url": "https://twitter.com/addyosmani/status/2137782466043654191",
+    "score": 17,
+    "descendants": 7,
+    "time": 1798528389,
+    "source": "hackernews"
+  },
+  {
+    "title": "Cyberattack cripples Rhode Island courts for second time in weeks",
+    "url": "https://www.yahoo.com/news/us/articles/cyberattack-cripples-rhode-island-courts-170000375.html",
+    "reddit_id": "1ywhxi3",
+    "score": 17,
+    "num_comments": 0,
+    "date": "2026-12-29T14:53:22",
+    "subreddit": "technews",
+    "source": "reddit-technews"
+  },
+  {
+    "hn_id": "51096907",
+    "title": "Withings explicitly banned its app from being used on GrapheneOS",
+    "url": "https://support.withings.com/hc/en-us/articles/50398036309905-Withings-App-2026-Q4-Release-Notes",
+    "score": 16,
+    "descendants": 13,
+    "time": 1798503841,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51100388",
+    "title": "Building a joyful and extensive font-testing machine",
+    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+    "score": 15,
+    "descendants": 2,
+    "time": 1798529975,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51101896",
+    "title": "AI-Generated Writing Is Infiltrating the Op-Ed Pages of 6 Major Publications",
+    "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed",
+    "score": 15,
+    "descendants": 1,
+    "time": 1798542102,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097548",
+    "title": "Cuba approves homegrown Alzheimer's drug",
+    "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
+    "score": 15,
+    "descendants": 1,
+    "time": 1798507983,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098008",
+    "title": "Portland, OR: Why \"The City That Works\" Stopped Working",
+    "url": "https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working",
+    "score": 14,
+    "descendants": 6,
+    "time": 1798511341,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097830",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "score": 14,
+    "descendants": 2,
+    "time": 1798509949,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51104263",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "score": 14,
+    "descendants": 1,
+    "time": 1798554890,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51098273",
+    "title": "Using Merkle trees as a final line of defense (and a challenge)",
+    "url": "https://blog.magnolia-ca.eu/signer/",
+    "score": 14,
+    "descendants": 0,
+    "time": 1798513296,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51102981",
+    "title": "Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom",
+    "url": "https://github.com/Cevanos/CeDesk",
+    "score": 12,
+    "descendants": 25,
+    "time": 1798549100,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51099219",
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "url": "https://melb.now/",
+    "score": 12,
+    "descendants": 4,
+    "time": 1798521137,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51096951",
+    "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "url": "https://omalled.com/projects/apps/uncraq/",
+    "score": 12,
+    "descendants": 2,
+    "time": 1798504099,
+    "source": "hackernews"
+  },
+  {
+    "hn_id": "51097120",
+    "title": "GrapheneOS to sell phones with it preinstalled",
+    "url": "https://grapheneos.social/@GrapheneOS/117866678107618504",
+    "score": 12,
+    "descendants": 0,
+    "time": 1798504984,
+    "source": "hackernews"
+  }
+]
